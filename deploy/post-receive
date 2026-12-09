@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+repo=$(pwd)
+while read -r old new ref; do
+    [[ $ref == refs/heads/main ]] || continue
+    export GIT_DIR="$repo"
+    (
+        flock -x 9
+        revision=$(git rev-parse refs/heads/main)
+        dir="$HOME/invoiceshelf-releases/$revision"
+        mkdir -p "$dir"
+        git archive "$revision" | tar -x -C "$dir"
+        cd "$dir"
+        docker compose -p invoiceshelf config --quiet
+        docker compose -p invoiceshelf pull --quiet
+        docker compose -p invoiceshelf up -d --wait --wait-timeout 150
+        sudo install -m 644 deploy/nginx.conf /etc/nginx/sites-available/billing.divyank.dev
+        sudo ln -sfn /etc/nginx/sites-available/billing.divyank.dev /etc/nginx/sites-enabled/billing.divyank.dev
+        sudo nginx -t
+        sudo systemctl reload nginx
+        curl -fsSL --retry 10 --retry-all-errors --retry-delay 2 -H 'Host: billing.divyank.dev' http://127.0.0.1:18090/ -o /dev/null
+        ln -sfn "$dir" "$HOME/invoiceshelf-current"
+        echo "Deployed $revision"
+    ) 9>"$HOME/.invoiceshelf-deploy.lock"
+done
