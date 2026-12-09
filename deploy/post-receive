@@ -11,14 +11,22 @@ while read -r old new ref; do
         mkdir -p "$dir"
         git archive "$revision" | tar -x -C "$dir"
         cd "$dir"
+        export GIT_WORK_TREE="$dir"
         docker compose -p invoiceshelf config --quiet
-        docker compose -p invoiceshelf pull --quiet
+        export COMPOSE_FILE=compose.yaml
+        if git diff --quiet b17289bfec3d820d47489541c5bb6a3b693d61c7 "$revision" -- . ':(exclude)deploy' ':(exclude)compose.yaml'; then
+            docker compose -p invoiceshelf pull --quiet
+        else
+            export COMPOSE_FILE=compose.yaml:deploy/build.yaml
+            export BILLING_REVISION="$revision"
+            docker compose -p invoiceshelf build
+        fi
         docker compose -p invoiceshelf up -d --wait --wait-timeout 150
         sudo install -m 644 deploy/nginx.conf /etc/nginx/sites-available/billing.divyank.dev
         sudo ln -sfn /etc/nginx/sites-available/billing.divyank.dev /etc/nginx/sites-enabled/billing.divyank.dev
         sudo nginx -t
         sudo systemctl reload nginx
-        curl -fsSL --retry 10 --retry-all-errors --retry-delay 2 -H 'Host: billing.divyank.dev' http://127.0.0.1:18090/ -o /dev/null
+        curl -fsS --retry 10 --retry-all-errors --retry-delay 2 -H 'Host: billing.divyank.dev' http://127.0.0.1:18090/ -o /dev/null
         ln -sfn "$dir" "$HOME/invoiceshelf-current"
         echo "Deployed $revision"
     ) 9>"$HOME/.invoiceshelf-deploy.lock"

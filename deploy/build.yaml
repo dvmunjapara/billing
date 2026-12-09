@@ -1,0 +1,6 @@
+services:
+  web:
+    image: local/invoiceshelf:${BILLING_REVISION:?}
+    build:
+      context: .
+      dockerfile: docker/production/Dockerfile
