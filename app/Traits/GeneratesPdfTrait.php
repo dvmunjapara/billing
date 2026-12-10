@@ -151,15 +151,11 @@ trait GeneratesPdfTrait
             '{CONTACT_TAX_ID}' => __('pdf_tax_id').': '.$customer->tax_id,
         ];
 
-        $customFields = $this->fields;
-        $customerCustomFields = $this->customer->fields;
-
-        foreach ($customFields as $customField) {
-            $fields['{'.$customField->customField->slug.'}'] = $customField->defaultAnswer;
-        }
-
-        foreach ($customerCustomFields as $customField) {
-            $fields['{'.$customField->customField->slug.'}'] = $customField->defaultAnswer;
+        foreach ($this->fields->concat($customer->fields) as $answer) {
+            $field = $answer->customField;
+            $value = $answer->defaultAnswer;
+            $fields['{'.$field->slug.'}'] = $value;
+            $fields['{'.$field->slug.':label}'] = filled($value) ? $field->label.': '.$value : '';
         }
 
         foreach ($fields as $key => $field) {

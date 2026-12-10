@@ -652,11 +652,17 @@ class Invoice extends Model implements HasMedia
 
     public function getCustomerBillingAddress()
     {
-        if ($this->customer && (! $this->customer->billingAddress()->exists())) {
-            return false;
-        }
-
         $format = CompanySetting::getSetting('invoice_billing_address_format', $this->company_id);
+
+        if (! $this->customer->billingAddress()->exists()) {
+            if (! str_contains((string) $format, '{CUSTOM_CUSTOMER_')) {
+                return false;
+            }
+
+            $address = $this->getFormattedString($format);
+
+            return filled(strip_tags($address)) ? $address : false;
+        }
 
         return $this->getFormattedString($format);
     }
