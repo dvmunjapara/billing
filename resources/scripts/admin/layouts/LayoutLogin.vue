@@ -1,147 +1,30 @@
 <template>
-  <div class="grid h-screen grid-cols-12 overflow-y-hidden bg-gray-100">
+  <main class="min-h-screen bg-gray-50 px-5 py-12 flex items-center justify-center">
     <NotificationRoot />
-
-    <div
-      class="
-        flex
-        items-center
-        justify-center
-        w-full
-        max-w-sm
-        col-span-12
-        p-4
-        mx-auto
-        text-gray-900
-        md:p-8 md:col-span-6
-        lg:col-span-4
-        flex-2
-        md:pb-48 md:pt-40
-      "
-    >
-      <div class="w-full">
-        <MainLogo
-          v-if="!loginPageLogo"
-          class="block w-48 h-auto max-w-full mb-32 text-primary-500"
-        />
-
-        <img
-          v-else
-          :src="loginPageLogo"
-          class="block w-48 h-auto max-w-full mb-32 text-primary-500"
-        />
-
+    <div class="w-full max-w-md">
+      <section class="rounded-lg border border-gray-200 bg-white px-7 py-9 shadow-sm sm:p-10">
+        <MainLogo v-if="!loginPageLogo" class="w-44 mb-8" />
+        <img v-else :src="loginPageLogo" alt="Company logo" class="max-w-44 max-h-16 mb-8" />
+        <h1 v-if="pageHeading" class="mb-3 text-2xl font-semibold text-gray-900">{{ pageHeading }}</h1>
+        <p v-if="pageDescription" class="mb-5 text-sm text-gray-600">{{ pageDescription }}</p>
         <router-view />
-
-        <div
-          class="
-            pt-24
-            mt-0
-            text-sm
-            not-italic
-            font-medium
-            leading-relaxed
-            text-left text-gray-400
-            md:pt-40
-          "
-        >
-          <p class="mb-3">
-            {{ copyrightText }}
-            {{ new Date().getFullYear() }}
-          </p>
-        </div>
-      </div>
+      </section>
+      <p class="mt-6 text-center text-xs text-gray-600">{{ copyrightText }} {{ new Date().getFullYear() }}</p>
     </div>
-    <div
-      class="
-        relative
-        flex-col
-        items-center
-        justify-center
-        hidden
-        w-full
-        h-full
-        pl-10
-        bg-no-repeat bg-cover
-        md:col-span-6
-        lg:col-span-8
-        md:flex
-        content-box
-        overflow-hidden
-      "
-    >
-      <LoginBackground class="absolute h-full w-full" />
-
-      <LoginPlanetCrater
-        class="absolute z-10 top-0 right-0 h-[300px] w-[420px]"
-      />
-
-      <LoginBackgroundOverlay class="absolute h-full w-full right-[7.5%]" />
-
-      <div class="md:pl-10 xl:pl-0 relative z-50 w-7/12 xl:w-5/12 xl:w-5/12">
-        <h1
-          class="
-            hidden
-            mb-3
-            text-3xl
-            leading-normal
-            text-left text-white
-            xl:text-5xl xl:leading-tight
-            md:none
-            lg:block
-          "
-        >
-          {{ pageHeading }}
-        </h1>
-        <p
-          class="
-            hidden
-            text-sm
-            not-italic
-            font-normal
-            leading-normal
-            text-left text-gray-100
-            xl:text-base xl:leading-6
-            md:none
-            lg:block
-          "
-        >
-          {{ pageDescription }}
-        </p>
-      </div>
-
-      <LoginBottomVector
-        class="
-          absolute
-          z-50
-          w-full
-          bg-no-repeat
-          content-bottom
-          h-[15vw]
-          lg:h-[22vw]
-          right-[32%]
-          bottom-0
-        "
-      />
-    </div>
-  </div>
+  </main>
 </template>
 
 <script setup>
 import NotificationRoot from '@/scripts/components/notifications/NotificationRoot.vue'
 import MainLogo from '@/scripts/components/icons/MainLogo.vue'
-import LoginBackground from '@/scripts/components/svg/LoginBackground.vue'
-import LoginPlanetCrater from '@/scripts/components/svg/LoginPlanetCrater.vue'
-import LoginBottomVector from '@/scripts/components/svg/LoginBottomVector.vue'
-import LoginBackgroundOverlay from '@/scripts/components/svg/LoginBackgroundOverlay.vue'
-import { computed, ref } from 'vue'
+import { computed } from 'vue'
 
 const pageHeading = computed(() => {
   if (window.login_page_heading) {
     return window.login_page_heading
   }
 
-  return 'Simple Invoicing for Individuals Small Businesses'
+  return ''
 })
 
 const pageDescription = computed(() => {
@@ -149,7 +32,7 @@ const pageDescription = computed(() => {
     return window.login_page_description
   }
 
-  return 'InvoiceShelf helps you track expenses, record payments & generate beautiful invoices & estimates.'
+  return ''
 })
 
 const copyrightText = computed(() => {

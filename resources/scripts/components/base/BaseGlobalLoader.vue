@@ -47,7 +47,6 @@
           top-1/2
           left-1/2
         "
-        alt="InvoiceShelf Logo"
       />
     </div>
   </div>

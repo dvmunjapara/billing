@@ -12,9 +12,7 @@
       px-4
       py-3
       md:h-16 md:px-8
-      bg-linear-to-r
-      from-primary-500
-      to-primary-400
+      bg-gray-50 border-b border-gray-200
     "
   >
     <router-link
@@ -34,7 +32,7 @@
       "
     >
       <img v-if="adminLogo" :src="adminLogo" class="h-6" />
-      <MainLogo v-else class="h-6" light-color="white" dark-color="white" />
+      <MainLogo v-else class="h-6" />
     </router-link>
 
     <!-- toggle button-->

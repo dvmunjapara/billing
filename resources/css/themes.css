@@ -1,13 +1,27 @@
+/* Better Light Theme Supabase: neutral surfaces with a green interaction accent. */
 :root {
-    --color-primary-50: rgb(241, 243, 255);
-    --color-primary-100: rgb(229, 231, 255);
-    --color-primary-200: rgb(206, 209, 255);
-    --color-primary-300: rgb(167, 170, 255);
-    --color-primary-400: rgb(118, 117, 255);
-    --color-primary-500: rgb(74, 61, 255);
-    --color-primary-600: rgb(51, 22, 255);
-    --color-primary-700: rgb(33, 4, 253);
-    --color-primary-800: rgb(27, 3, 211);
-    --color-primary-900: rgb(25, 5, 173);
-    --color-primary-950: rgb(9, 0, 118);
+    --color-primary-50: #f1faf5;
+    --color-primary-100: #ddf3e6;
+    --color-primary-200: #b9e8cd;
+    --color-primary-300: #83d6a8;
+    --color-primary-400: #45ae79;
+    --color-primary-500: oklch(0.5568 0.1355 155.812);
+    --color-primary-600: #157045;
+    --color-primary-700: #125b39;
+    --color-primary-800: #104a2f;
+    --color-primary-900: #103c28;
+    --color-primary-950: #082417;
+}
+
+@theme {
+    --color-gray-50: oklch(0.9911 0 0);
+    --color-gray-100: oklch(0.9461 0 0);
+    --color-gray-200: oklch(0.9037 0 0);
+    --color-gray-300: oklch(0.82 0 0);
+    --color-gray-400: oklch(0.64 0 0);
+    --color-gray-500: oklch(0.5452 0 0);
+    --color-gray-600: oklch(0.4386 0 0);
+    --color-gray-700: oklch(0.35 0 0);
+    --color-gray-800: oklch(0.2435 0 0);
+    --color-gray-900: oklch(0.2046 0 0);
 }

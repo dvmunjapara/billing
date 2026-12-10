@@ -11,8 +11,8 @@
         h-8
         md:h-9
         ml-2
-        text-sm text-white
-        bg-white/20
+        text-sm text-gray-800
+        bg-gray-100
         rounded
         cursor-pointer
       "
@@ -24,7 +24,7 @@
       >
         {{ companyStore.selectedCompany.name }}
       </span>
-      <BaseIcon name="ChevronDownIcon" class="h-5 ml-1 text-white" />
+      <BaseIcon name="ChevronDownIcon" class="h-5 ml-1 text-gray-800" />
     </div>
 
     <transition

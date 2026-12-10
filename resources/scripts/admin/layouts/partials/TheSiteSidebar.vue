@@ -27,7 +27,7 @@
         leave-from="translate-x-0"
         leave-to="-translate-x-full"
       >
-        <div class="relative flex flex-col flex-1 w-full max-w-xs bg-white">
+        <div class="relative flex flex-col flex-1 w-full max-w-xs bg-gray-100">
           <TransitionChild
             as="template"
             enter="ease-in-out duration-300"
@@ -67,7 +67,6 @@
             <div class="flex items-center shrink-0 px-4 mb-10">
               <MainLogo
                 class="block h-auto max-w-full w-36 text-primary-400"
-                alt="InvoiceShelf Logo"
               />
             </div>
 
@@ -82,7 +81,7 @@
                 :to="item.link"
                 :class="[
                   hasActiveUrl(item.link)
-                    ? 'text-primary-500 border-l-primary-500 bg-gray-100 '
+                    ? 'text-primary-500 border-l-primary-500 bg-primary-50 '
                     : 'text-black border-l-transparent',
                   'cursor-pointer px-0 pl-4 py-3 flex items-center border-l-4 border-solid text-sm not-italic font-medium',
                 ]"
@@ -118,7 +117,7 @@
       h-screen
       pb-32
       overflow-y-auto
-      bg-white
+      bg-gray-100
       border-r border-gray-200 border-solid
       xl:w-64
       md:fixed md:flex md:flex-col md:inset-y-0
@@ -136,7 +135,7 @@
         :to="item.link"
         :class="[
           hasActiveUrl(item.link)
-            ? 'text-primary-500 border-l-primary-500 bg-gray-100 '
+            ? 'text-primary-500 border-l-primary-500 bg-primary-50 '
             : 'text-black border-l-transparent',
           'cursor-pointer px-0 pl-6 hover:bg-gray-50 py-3 group flex items-center border-l-4 border-solid text-sm not-italic font-medium',
         ]"
