@@ -1,13 +1,6 @@
 <template>
-  <span class="billing-name">Billing</span>
+  <span class="inline-flex items-center gap-1.5 whitespace-nowrap text-xl font-semibold leading-6 tracking-tight text-gray-900">
+    <img src="/favicons/orderstory.png" alt="" class="size-7 shrink-0" />
+    OrderStory
+  </span>
 </template>
-
-<style scoped>
-.billing-name {
-  color: var(--color-gray-900);
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.025em;
-}
-</style>

@@ -43,13 +43,13 @@ function get_app_setting($key)
  */
 function get_page_title($company_id)
 {
+    $defaultPageTitle = 'OrderStory';
+
     if (! InstallUtils::isDbCreated()) {
-        return null;
+        return $defaultPageTitle;
     }
 
     $routeName = Route::currentRouteName();
-
-    $defaultPageTitle = 'InvoiceShelf - Self Hosted Invoicing Platform';
 
     if ($routeName === 'customer.dashboard') {
         $pageTitle = CompanySetting::getSetting('customer_portal_page_title', $company_id);

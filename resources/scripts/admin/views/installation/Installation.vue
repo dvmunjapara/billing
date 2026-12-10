@@ -1,12 +1,7 @@
 <template>
   <div class="flex flex-col items-center justify-between w-full pt-10">
 
-    <img
-      id="logo-invoiceshelf"
-      :src="getTickImage()"
-      alt="InvoiceShelf Logo"
-      class="h-12 mb-5 md:mb-10"
-    />
+    <MainLogo class="mb-5 md:mb-10" />
 
     <BaseWizard
       :steps="9"
@@ -19,6 +14,7 @@
 </template>
 
 <script>
+import MainLogo from '@/scripts/components/icons/MainLogo.vue'
 import { ref } from 'vue'
 import Step0SetLanguage from './Step0SetLanguage.vue'
 import Step1RequirementsCheck from './Step1RequirementsCheck.vue'
@@ -35,6 +31,7 @@ import { useRouter } from 'vue-router'
 
 export default {
   components: {
+    MainLogo,
     step_0: Step0SetLanguage,
     step_1: Step1RequirementsCheck,
     step_2: Step2PermissionCheck,
@@ -108,18 +105,12 @@ export default {
 
     function onNavClick(e) {}
 
-    function getTickImage() {
-      const imgUrl = new URL('$images/logo.png', import.meta.url)
-      return imgUrl
-    }
-
     return {
       stepComponent,
       currentStepNumber,
       onStepChange,
       saveStepProgress,
       onNavClick,
-      getTickImage
     }
   },
 }
