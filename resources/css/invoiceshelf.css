@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @import "./themes.css";
+@import "flatpickr/dist/themes/dark.css";
+@import "./components/date-picker.css";
 @import "./components/animation.css";
 @import "./components/pace-loader.css";
 @import "./components/v-tooltips.css";

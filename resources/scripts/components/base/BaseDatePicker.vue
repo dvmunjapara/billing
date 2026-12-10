@@ -48,8 +48,6 @@
 
 <script type="text/babel" setup>
 import FlatPickr from 'vue-flatpickr-component'
-import 'flatpickr/dist/themes/dark.css'
-import '@/css/components/date-picker.css'
 import { Arabic } from 'flatpickr/dist/l10n/ar.js'
 import { Czech } from 'flatpickr/dist/l10n/cs.js'
 import { German } from 'flatpickr/dist/l10n/de.js'
