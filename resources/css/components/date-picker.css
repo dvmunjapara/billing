@@ -1,45 +1,45 @@
-.flatpickr-calendar {
+:root .flatpickr-calendar {
     background: var(--billing-popover);
     border-color: var(--billing-border);
     box-shadow: 0 0 0 1px var(--billing-border);
 }
 
-.flatpickr-calendar.arrowTop::before {
+:root .flatpickr-calendar.arrowTop::before {
     border-bottom-color: var(--billing-border);
 }
 
-.flatpickr-calendar.arrowTop::after {
+:root .flatpickr-calendar.arrowTop::after {
     border-bottom-color: var(--billing-popover);
 }
 
-.flatpickr-calendar.arrowBottom::before {
+:root .flatpickr-calendar.arrowBottom::before {
     border-top-color: var(--billing-border);
 }
 
-.flatpickr-calendar.arrowBottom::after {
+:root .flatpickr-calendar.arrowBottom::after {
     border-top-color: var(--billing-popover);
 }
 
-.flatpickr-calendar .flatpickr-months .flatpickr-month,
-.flatpickr-calendar .flatpickr-current-month .flatpickr-monthDropdown-months,
-.flatpickr-calendar .flatpickr-current-month .flatpickr-monthDropdown-months .flatpickr-monthDropdown-month,
-.flatpickr-calendar .flatpickr-weekdays,
-.flatpickr-calendar .flatpickr-weekday {
+:root .flatpickr-calendar .flatpickr-months .flatpickr-month,
+:root .flatpickr-calendar .flatpickr-current-month .flatpickr-monthDropdown-months,
+:root .flatpickr-calendar .flatpickr-current-month .flatpickr-monthDropdown-months .flatpickr-monthDropdown-month,
+:root .flatpickr-calendar .flatpickr-weekdays,
+:root .flatpickr-calendar .flatpickr-weekday {
     background: var(--billing-popover);
     color: var(--billing-foreground);
 }
 
-.flatpickr-calendar .flatpickr-day.today {
+:root .flatpickr-calendar .flatpickr-day.today {
     border-color: var(--billing-primary);
 }
 
-.flatpickr-calendar .flatpickr-day:not(.flatpickr-disabled, .selected, .startRange, .endRange):is(:hover, :focus) {
+:root .flatpickr-calendar .flatpickr-day:not(.flatpickr-disabled, .selected, .startRange, .endRange):is(:hover, :focus) {
     background: var(--billing-accent);
     border-color: var(--billing-accent);
     color: var(--billing-accent-foreground);
 }
 
-.flatpickr-calendar .flatpickr-day:is(.selected, .startRange, .endRange) {
+:root .flatpickr-calendar .flatpickr-day:is(.selected, .startRange, .endRange) {
     background: var(--billing-primary);
     border-color: var(--billing-primary);
     color: var(--billing-primary-foreground);
