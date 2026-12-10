@@ -48,7 +48,8 @@
 
 <script type="text/babel" setup>
 import FlatPickr from 'vue-flatpickr-component'
-import 'flatpickr/dist/flatpickr.css'
+import 'flatpickr/dist/themes/dark.css'
+import '@/css/components/date-picker.css'
 import { Arabic } from 'flatpickr/dist/l10n/ar.js'
 import { Czech } from 'flatpickr/dist/l10n/cs.js'
 import { German } from 'flatpickr/dist/l10n/de.js'
@@ -121,7 +122,7 @@ const props = defineProps({
   defaultInputClass: {
     type: String,
     default:
-      'font-base pl-8 py-2 outline-hidden focus:ring-primary-400 focus:outline-hidden focus:border-primary-400 block w-full sm:text-sm border-gray-200 rounded-md text-black',
+      'font-base pl-8 py-2 bg-input outline-hidden focus:ring-primary-400 focus:outline-hidden focus:border-primary-400 block w-full sm:text-sm border-gray-200 rounded-md text-black',
   },
   time24hr: {
     type: Boolean,
@@ -282,7 +283,7 @@ const inputInvalidClass = computed(() => {
 
 const inputDisabledClass = computed(() => {
   if (props.disabled) {
-    return 'border border-solid rounded-md outline-hidden input-field box-border-2 base-date-picker-input placeholder-gray-400 bg-gray-200 text-gray-600 border-gray-200'
+    return 'cursor-not-allowed opacity-60'
   }
 
   return ''
