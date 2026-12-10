@@ -1,5 +1,4 @@
 import '../css/invoiceshelf.css'
-import 'v-tooltip/dist/v-tooltip.css'
 import '@/scripts/http'
 import * as VueRouter from 'vue-router'
 import router from '@/scripts/router/index'

@@ -39,12 +39,12 @@
                 overflow-hidden
                 rounded-md
                 shadow-lg
-                ring-1 ring-black/5
+                ring-1 ring-gray-200
               "
             >
               <!-- Tax Search Input  -->
 
-              <div class="relative bg-card">
+              <div class="relative bg-popover">
                 <div class="relative p-4">
                   <BaseInput
                     v-model="textSearch"

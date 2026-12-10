@@ -50,10 +50,10 @@
               overflow-hidden
               rounded-md
               shadow-lg
-              ring-1 ring-black/5
+              ring-1 ring-gray-200
             "
           >
-            <div class="relative grid bg-card">
+            <div class="relative grid bg-popover">
               <div class="relative p-4">
                 <BaseInput
                   v-model="textSearch"

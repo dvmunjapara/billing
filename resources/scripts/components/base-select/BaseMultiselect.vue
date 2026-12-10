@@ -437,7 +437,7 @@ export default {
       required: false,
       default: () => ({
         container:
-          'p-0 relative mx-auto w-full flex items-center justify-end box-border cursor-pointer border border-gray-200 rounded-md bg-card text-sm leading-snug outline-hidden max-h-10',
+          'p-0 relative mx-auto w-full flex items-center justify-end box-border cursor-pointer border border-gray-200 rounded-md bg-input text-sm leading-snug outline-hidden max-h-10',
         containerDisabled:
           'cursor-default bg-gray-200/50 !text-gray-400',
         containerOpen: '',
@@ -451,9 +451,9 @@ export default {
         multipleLabel:
           'flex items-center h-full absolute left-0 top-0 pointer-events-none bg-transparent leading-snug pl-3.5',
         search:
-          'w-full absolute inset-0 outline-hidden appearance-none box-border border-0 text-sm font-sans bg-card rounded-md pl-3.5',
+          'w-full absolute inset-0 outline-hidden appearance-none box-border border-0 text-sm font-sans bg-input rounded-md pl-3.5',
         tags: 'grow shrink flex flex-wrap mt-1 pl-2',
-        tag: 'bg-primary-500 text-white text-sm font-semibold py-0.5 pl-2 rounded mr-1 mb-1 flex items-center whitespace-nowrap',
+        tag: 'bg-primary-500 text-primary-foreground text-sm font-semibold py-0.5 pl-2 rounded mr-1 mb-1 flex items-center whitespace-nowrap',
         tagDisabled: 'pr-2 !bg-gray-400 text-white',
         tagRemove:
           'flex items-center justify-center p-1 mx-0.5 rounded-xs hover:bg-black/10 group',
@@ -461,7 +461,7 @@ export default {
           'bg-multiselect-remove text-white bg-center bg-no-repeat opacity-30 inline-block w-3 h-3 group-hover:opacity-60',
         tagsSearchWrapper: 'inline-block relative mx-1 mb-1 grow shrink h-full',
         tagsSearch:
-          'absolute inset-0 border-0 focus:outline-hidden !shadow-none !focus:shadow-none appearance-none p-0 text-sm font-sans box-border w-full',
+          'absolute inset-0 border-0 focus:outline-hidden !shadow-none !focus:shadow-none appearance-none p-0 text-sm font-sans box-border bg-transparent w-full',
         tagsSearchCopy: 'invisible whitespace-pre-wrap inline-block h-px',
         placeholder:
           'flex items-center h-full absolute left-0 top-0 pointer-events-none bg-transparent leading-snug pl-3.5 text-gray-400 text-sm',
@@ -475,7 +475,7 @@ export default {
         spinner:
           'bg-multiselect-spinner bg-center bg-no-repeat w-4 h-4 z-10 mr-3.5 animate-spin shrink-0 grow-0',
         dropdown:
-          'max-h-60 shadow-lg absolute -left-px -right-px -bottom-1 border border-gray-300 mt-1 overflow-y-auto z-50 bg-card flex flex-col rounded-md',
+          'max-h-60 shadow-lg absolute -left-px -right-px -bottom-1 border border-gray-300 mt-1 overflow-y-auto z-50 bg-popover flex flex-col rounded-md',
         dropdownTop:
           '-translate-y-full -top-2 bottom-auto flex-col-reverse rounded-md',
         dropdownBottom: 'translate-y-full',
@@ -487,22 +487,22 @@ export default {
           'flex text-sm box-border items-center justify-start text-left py-1 px-3 font-semibold bg-gray-200 cursor-default leading-normal',
         groupLabelPointable: 'cursor-pointer',
         groupLabelPointed: 'bg-gray-300 text-gray-700',
-        groupLabelSelected: 'bg-primary-600 text-white',
+        groupLabelSelected: 'bg-primary-600 text-primary-foreground',
         groupLabelDisabled: 'bg-gray-100 text-gray-300 cursor-not-allowed',
-        groupLabelSelectedPointed: 'bg-primary-600 text-white opacity-90',
+        groupLabelSelectedPointed: 'bg-primary-600 text-primary-foreground opacity-90',
         groupLabelSelectedDisabled:
           'text-primary-100 bg-primary-600/50 cursor-not-allowed',
         groupOptions: 'p-0 m-0',
         option:
           'flex items-center justify-start box-border text-left cursor-pointer text-sm leading-snug py-2 px-3',
-        optionPointed: 'text-gray-800 bg-gray-100',
-        optionSelected: 'text-white bg-primary-500',
+        optionPointed: 'text-accent-foreground bg-accent',
+        optionSelected: 'text-primary-foreground bg-primary-500',
         optionDisabled: 'text-gray-300 cursor-not-allowed',
-        optionSelectedPointed: 'text-white bg-primary-500 opacity-90',
+        optionSelectedPointed: 'text-primary-foreground bg-primary-500 opacity-90',
         optionSelectedDisabled:
           'text-primary-100 bg-primary-500/50 cursor-not-allowed',
-        noOptions: 'py-2 px-3 text-gray-600 bg-card',
-        noResults: 'py-2 px-3 text-gray-600 bg-card',
+        noOptions: 'py-2 px-3 text-gray-600 bg-popover',
+        noResults: 'py-2 px-3 text-gray-600 bg-popover',
         fakeInput:
           'bg-transparent absolute left-0 right-0 -bottom-px w-full h-px border-0 p-0 appearance-none outline-hidden text-transparent',
         spacer: 'h-9 py-px box-content',

@@ -69,7 +69,7 @@ const props = defineProps({
 })
 
 const containerClasses = computed(() => {
-  const baseClass = `origin-top-right rounded-md shadow-lg bg-card ring-1 ring-black/5 divide-y divide-gray-100 focus:outline-hidden`
+  const baseClass = `origin-top-right rounded-md shadow-lg bg-popover ring-1 ring-gray-200 divide-y divide-gray-100 focus:outline-hidden`
   return `${baseClass} ${props.containerClass}`
 })
 

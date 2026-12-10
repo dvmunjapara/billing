@@ -27,7 +27,7 @@
           pl-3
           pr-10
           text-left
-          bg-card
+          bg-input
           border border-gray-200
           rounded-md
           shadow-xs
@@ -82,11 +82,11 @@
             mt-1
             overflow-auto
             text-base
-            bg-card
+            bg-popover
             rounded-md
             shadow-lg
             max-h-60
-            ring-1 ring-black/5
+            ring-1 ring-gray-200
             focus:outline-hidden
             sm:text-sm
           "
@@ -100,7 +100,7 @@
           >
             <li
               :class="[
-                active ? 'text-white bg-primary-600' : 'text-gray-900',
+                active ? 'text-accent-foreground bg-accent' : 'text-gray-900',
                 'cursor-default select-none relative py-2 pl-3 pr-9',
               ]"
             >
@@ -116,7 +116,7 @@
               <span
                 v-if="selected"
                 :class="[
-                  active ? 'text-white' : 'text-primary-600',
+                  active ? 'text-accent-foreground' : 'text-primary-600',
                   'absolute inset-y-0 right-0 flex items-center pr-4',
                 ]"
               >

@@ -47,6 +47,8 @@
     --color-primary-foreground: var(--billing-primary-foreground);
     --color-input: var(--billing-input);
     --color-card: var(--billing-card);
+    --color-popover: var(--billing-popover);
+    --color-overlay: #000;
 }
 
 @layer base {

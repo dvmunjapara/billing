@@ -30,7 +30,7 @@
           leave-to="opacity-0"
         >
           <DialogOverlay
-            class="fixed inset-0 transition-opacity bg-gray-500/75"
+            class="fixed inset-0 transition-opacity bg-overlay/60"
           />
         </TransitionChild>
 

@@ -243,8 +243,8 @@
               overflow-hidden
               rounded-md
               shadow-lg
-              ring-1 ring-black/5
-              bg-card
+              ring-1 ring-gray-200
+              bg-popover
             "
           >
             <div class="relative">
