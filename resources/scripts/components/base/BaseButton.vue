@@ -81,11 +81,11 @@ const placeHolderSize = computed(() => {
 
 const variantClass = computed(() => {
   return {
-    'border-transparent shadow-xs text-white bg-primary-600 hover:bg-primary-700 focus:ring-primary-500':
+    'border-transparent shadow-xs text-primary-foreground bg-primary-600 hover:bg-primary-600/90 focus:ring-primary-500':
       props.variant === 'primary',
-    'border-transparent text-primary-800 bg-primary-100 hover:bg-primary-200 focus:ring-primary-500':
+    'border-transparent text-accent-foreground bg-accent hover:bg-accent/80 focus:ring-primary-500':
       props.variant === 'secondary',
-    'border-solid border-primary-500 font-normal transition ease-in-out duration-150 text-primary-500 hover:bg-primary-200 shadow-inner focus:ring-primary-500':
+    'border-solid border-primary-500 font-normal transition ease-in-out duration-150 text-primary-500 hover:bg-accent hover:text-accent-foreground shadow-inner focus:ring-primary-500':
       props.variant == 'primary-outline',
     'border-gray-200 text-gray-700 bg-card hover:bg-gray-50 focus:ring-primary-500 focus:ring-offset-0':
       props.variant == 'white',
@@ -110,8 +110,8 @@ const iconLeftClass = computed(() => {
 
 const iconVariantClass = computed(() => {
   return {
-    'text-white': props.variant === 'primary',
-    'text-primary-800': props.variant === 'secondary',
+    'text-primary-foreground': props.variant === 'primary',
+    'text-accent-foreground': props.variant === 'secondary',
     'text-gray-700': props.variant === 'white',
     'text-gray-400': props.variant === 'gray',
   }

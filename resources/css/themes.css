@@ -12,6 +12,8 @@
     --billing-input: oklch(0.2603 0 0);
     --billing-primary: oklch(0.5568 0.1355 155.8120);
     --billing-primary-foreground: oklch(0.9213 0.0135 167.1556);
+    --billing-accent: oklch(0.3132 0 0);
+    --billing-accent-foreground: oklch(0.9851 0 0);
     --billing-chart-2: oklch(0.7137 0.1434 254.6240);
     --billing-chart-5: oklch(0.7845 0.1325 181.9120);
     --billing-destructive: oklch(0.3123 0.0852 29.7877);
@@ -20,11 +22,11 @@
     --color-primary-100: color-mix(in oklch, var(--billing-primary) 22%, var(--billing-card));
     --color-primary-200: color-mix(in oklch, var(--billing-primary) 36%, var(--billing-card));
     --color-primary-300: var(--billing-primary);
-    --color-primary-400: var(--billing-chart-5);
-    --color-primary-500: var(--billing-chart-5);
+    --color-primary-400: var(--billing-primary);
+    --color-primary-500: var(--billing-primary);
     --color-primary-600: var(--billing-primary);
     --color-primary-700: color-mix(in oklch, var(--billing-primary) 85%, black);
-    --color-primary-800: oklch(0.8003 0.1821 151.7110);
+    --color-primary-800: var(--billing-primary-foreground);
     --color-primary-900: oklch(0.9213 0.0135 167.1556);
     --color-primary-950: oklch(0.9213 0.0135 167.1556);
 }
@@ -40,6 +42,9 @@
     --color-gray-700: oklch(0.9213 0.0135 167.1556);
     --color-gray-800: oklch(0.9213 0.0135 167.1556);
     --color-gray-900: var(--billing-foreground);
+    --color-accent: var(--billing-accent);
+    --color-accent-foreground: var(--billing-accent-foreground);
+    --color-primary-foreground: var(--billing-primary-foreground);
     --color-input: var(--billing-input);
     --color-card: var(--billing-card);
 }

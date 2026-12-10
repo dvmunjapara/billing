@@ -81,7 +81,7 @@
                 :to="item.link"
                 :class="[
                   hasActiveUrl(item.link)
-                    ? 'text-primary-500 border-l-primary-500 bg-primary-50 '
+                    ? 'text-accent-foreground border-l-primary-500 bg-accent '
                     : 'text-black border-l-transparent',
                   'cursor-pointer px-0 pl-4 py-3 flex items-center border-l-4 border-solid text-sm not-italic font-medium',
                 ]"
@@ -91,7 +91,7 @@
                   :name="item.icon"
                   :class="[
                     hasActiveUrl(item.link)
-                      ? 'text-primary-500 '
+                      ? 'text-accent-foreground '
                       : 'text-gray-400',
                     'mr-4 shrink-0 h-5 w-5',
                   ]"
@@ -135,7 +135,7 @@
         :to="item.link"
         :class="[
           hasActiveUrl(item.link)
-            ? 'text-primary-500 border-l-primary-500 bg-primary-50 '
+            ? 'text-accent-foreground border-l-primary-500 bg-accent '
             : 'text-black border-l-transparent',
           'cursor-pointer px-0 pl-6 hover:bg-gray-50 py-3 group flex items-center border-l-4 border-solid text-sm not-italic font-medium',
         ]"
@@ -144,7 +144,7 @@
           :name="item.icon"
           :class="[
             hasActiveUrl(item.link)
-              ? 'text-primary-500 group-hover:text-primary-500 '
+              ? 'text-accent-foreground group-hover:text-accent-foreground '
               : 'text-gray-400 group-hover:text-black',
             'mr-4 shrink-0 h-5 w-5 ',
           ]"
