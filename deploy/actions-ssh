@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+repo="$HOME/repos/genesis-billing.git"
+
+case "${SSH_ORIGINAL_COMMAND:-}" in
+    "git-receive-pack 'repos/genesis-billing.git'")
+        exec /usr/bin/git-receive-pack "$repo"
+        ;;
+    "billing-deploy "*)
+        revision=${SSH_ORIGINAL_COMMAND#billing-deploy }
+        [[ $revision =~ ^[0-9a-f]{40}$ ]]
+        cd "$repo"
+        [[ $(git rev-parse refs/heads/main) == "$revision" ]]
+        if [[ $(readlink "$HOME/invoiceshelf-current" || true) != "$HOME/invoiceshelf-releases/$revision" ]]; then
+            printf '%s %s refs/heads/main\n' "$revision" "$revision" | hooks/post-receive
+        fi
+        [[ $(readlink "$HOME/invoiceshelf-current") == "$HOME/invoiceshelf-releases/$revision" ]]
+        ;;
+    *)
+        echo 'This key only supports Billing deployment.' >&2
+        exit 1
+        ;;
+esac

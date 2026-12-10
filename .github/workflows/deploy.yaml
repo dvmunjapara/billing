@@ -1,0 +1,47 @@
+name: Deploy Billing
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: billing-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Deploy over SSH and verify the running revision
+        env:
+          DEPLOY_KEY: ${{ secrets.BILLING_DEPLOY_KEY }}
+          DEPLOY_TARGET: ubuntu@144.24.105.29
+        run: |
+          set -euo pipefail
+          key_dir=$(mktemp -d)
+          trap 'rm -rf "$key_dir"' EXIT
+          printf '%s\n' "$DEPLOY_KEY" > "$key_dir/key"
+          chmod 600 "$key_dir/key"
+          cp deploy/production-known-hosts "$key_dir/known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $key_dir/key -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$key_dir/known_hosts -o ServerAliveInterval=30"
+
+          current_main=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [[ "$current_main" != "$GITHUB_SHA" ]]; then
+            echo "Skipping $GITHUB_SHA because main has advanced to $current_main."
+            exit 0
+          fi
+
+          git push --no-follow-tags "$DEPLOY_TARGET:repos/genesis-billing.git" "$GITHUB_SHA:refs/heads/main"
+          ssh -i "$key_dir/key" -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile="$key_dir/known_hosts" -o ServerAliveInterval=30 \
+            "$DEPLOY_TARGET" "billing-deploy $GITHUB_SHA"
+          curl --fail --silent --show-error --location --retry 5 --max-time 20 https://billing.divyank.dev/login > /dev/null
