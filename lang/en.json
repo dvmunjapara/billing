@@ -932,7 +932,7 @@
     "company_info": {
       "company_info": "Company info",
       "company_name": "Company Name",
-      "tax_id": "Tax Identification Number",
+      "tax_id": "GST No",
       "vat_id": "VAT Identification Number",
       "company_logo": "Company Logo",
       "section_description": "Information about your company that will be displayed on invoices, estimates and other documents created by InvoiceShelf.",
