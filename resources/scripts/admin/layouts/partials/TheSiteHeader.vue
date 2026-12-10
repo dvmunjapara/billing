@@ -45,7 +45,7 @@
         overflow-visible
         text-sm
         ease-linear
-        bg-white
+        bg-card
         border-0
         rounded
         cursor-pointer
@@ -73,7 +73,7 @@
                 h-8
                 ml-2
                 text-sm text-black
-                bg-white
+                bg-card
                 rounded
                 md:h-9 md:w-9
               "

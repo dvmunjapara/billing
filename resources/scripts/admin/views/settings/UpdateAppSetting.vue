@@ -41,7 +41,7 @@
             <h3 class="text-sm font-medium text-primary-800">
               {{ $t('settings.update_app.containerized_title') }}
             </h3>
-            <div class="mt-2 text-sm text-primary-700">
+            <div class="mt-2 text-sm text-primary-800">
               <p>{{ $t('settings.update_app.containerized_message') }}</p>
               <pre
                 class="mt-3 overflow-x-auto rounded-md bg-gray-200 p-3 text-xs text-gray-600"
@@ -87,7 +87,7 @@ docker compose up --force-recreate --build -d</pre>
               <h3 class="text-sm font-medium text-primary-800">
                 {{ $t('general.note') }}
               </h3>
-              <div class="mt-2 text-sm text-primary-700">
+              <div class="mt-2 text-sm text-primary-800">
                 <p>
                   {{ $t('settings.update_app.update_warning') }}
                 </p>

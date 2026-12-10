@@ -2,7 +2,7 @@
   <Disclosure
     v-slot="{ open }"
     as="nav"
-    class="bg-white shadow-xs fixed top-0 left-0 z-20 w-full"
+    class="bg-card shadow-xs fixed top-0 left-0 z-20 w-full"
   >
     <div class="mx-auto px-8">
       <div class="flex justify-between h-16 w-full">
@@ -46,7 +46,7 @@
           <button
             type="button"
             class="
-              bg-white
+              bg-card
               p-1
               rounded-full
               text-gray-400
@@ -65,7 +65,7 @@
               <template #activator>
                 <MenuButton
                   class="
-                    bg-white
+                    bg-card
                     flex
                     text-sm
                     rounded-full
@@ -106,7 +106,7 @@
           <!-- Mobile menu button -->
           <DisclosureButton
             class="
-              bg-white
+              bg-card
               inline-flex
               items-center
               justify-center
@@ -136,7 +136,7 @@
           :to="`/${globalStore.companySlug}${item.link}`"
           :class="[
             hasActiveUrl(item.link)
-              ? 'bg-primary-50 border-primary-500 text-primary-700'
+              ? 'bg-primary-50 border-primary-500 text-primary-800'
               : 'border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800',
             'block pl-3 pr-4 py-2 border-l-4 text-base font-medium',
           ]"
@@ -161,7 +161,7 @@
             type="button"
             class="
               ml-auto
-              bg-white
+              bg-card
               shrink-0
               p-1
               rounded-full
@@ -181,7 +181,7 @@
             :to="item.link"
             :class="[
               hasActiveUrl(item.link)
-                ? 'bg-primary-50 border-primary-500 text-primary-700'
+                ? 'bg-primary-50 border-primary-500 text-primary-800'
                 : 'border-transparent text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800',
               'block pl-3 pr-4 py-2 border-l-4 text-base font-medium',
             ]"

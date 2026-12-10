@@ -6,7 +6,7 @@
       flex
       justify-between
       p-3
-      bg-white
+      bg-card
       rounded
       shadow
       hover:bg-gray-50

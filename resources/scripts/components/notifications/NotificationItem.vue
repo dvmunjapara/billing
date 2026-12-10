@@ -1,6 +1,6 @@
 <template>
   <div
-    :class="success || info ? 'bg-white' : 'bg-red-50'"
+    :class="success || info ? 'bg-card' : 'bg-red-50'"
     class="
       max-w-sm
       mb-3

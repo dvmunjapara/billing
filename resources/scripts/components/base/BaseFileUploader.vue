@@ -48,7 +48,7 @@
 
       <a
         href="#"
-        class="absolute z-30 bg-white rounded-full -bottom-3 -right-3 group"
+        class="absolute z-30 bg-card rounded-full -bottom-3 -right-3 group"
         @click.prevent.stop="onBrowse"
       >
         <BaseIcon
@@ -160,7 +160,7 @@
           justify-center
           w-8
           h-8
-          bg-white
+          bg-card
           border border-gray-200
           rounded-full
           shadow-md
@@ -188,7 +188,7 @@
           block
           p-2
           m-2
-          bg-white
+          bg-card
           border border-gray-200
           rounded
           hover:border-gray-500
@@ -261,7 +261,7 @@
             justify-center
             w-8
             h-8
-            bg-white
+            bg-card
             border border-gray-200
             rounded-full
             shadow-md
@@ -286,7 +286,7 @@
           block
           p-2
           m-2
-          bg-white
+          bg-card
           border border-gray-200
           rounded
           hover:border-gray-500
@@ -359,7 +359,7 @@
             justify-center
             w-8
             h-8
-            bg-white
+            bg-card
             border border-gray-200
             rounded-full
             shadow-md

@@ -53,7 +53,7 @@
               ring-1 ring-black/5
             "
           >
-            <div class="relative grid bg-white">
+            <div class="relative grid bg-card">
               <div class="relative p-4">
                 <BaseInput
                   v-model="textSearch"

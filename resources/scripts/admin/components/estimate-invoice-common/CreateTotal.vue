@@ -4,7 +4,7 @@
       px-5
       py-4
       mt-6
-      bg-white
+      bg-card
       border border-gray-200 border-solid
       rounded
       md:min-w-[390px]

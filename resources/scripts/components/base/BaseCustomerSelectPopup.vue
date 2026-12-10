@@ -16,7 +16,7 @@
       class="
         flex flex-col
         p-4
-        bg-white
+        bg-card
         border border-gray-200 border-solid
         min-h-[170px]
         rounded-md
@@ -187,7 +187,7 @@
             px-0
             p-0
             py-16
-            bg-white
+            bg-card
             border border-gray-200 border-solid
             rounded-md
             min-h-[170px]
@@ -244,7 +244,7 @@
               rounded-md
               shadow-lg
               ring-1 ring-black/5
-              bg-white
+              bg-card
             "
           >
             <div class="relative">

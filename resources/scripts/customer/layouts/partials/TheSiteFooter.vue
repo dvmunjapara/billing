@@ -13,7 +13,7 @@
       text-sm
       font-normal
       text-gray-700
-      bg-white
+      bg-card
     "
   >
     Powered by

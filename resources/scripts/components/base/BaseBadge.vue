@@ -5,7 +5,7 @@
       py-1
       text-sm
       font-normal
-      text-center text-green-800
+      text-center text-green-200
       uppercase
       bg-success
     "

@@ -37,7 +37,7 @@
     >
       <div
         v-if="isShow"
-        class="absolute right-0 mt-2 bg-white rounded-md shadow-lg"
+        class="absolute right-0 mt-2 bg-card rounded-md shadow-lg"
       >
         <div
           class="

@@ -25,7 +25,7 @@ const props = defineProps({
   stepContainerClass: {
     type: String,
     default:
-      'w-full p-8 mb-8 bg-white border border-gray-200 border-solid rounded',
+      'w-full p-8 mb-8 bg-card border border-gray-200 border-solid rounded',
   },
   stepTitleClass: {
     type: String,

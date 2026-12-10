@@ -18,7 +18,7 @@
       <label
         v-if="data.purchased"
         class="
-          bg-white/75
+          bg-card/75
           text-xs
           px-3
           py-1
@@ -33,7 +33,7 @@
         v-if="data.installed"
         class="
           ml-2
-          bg-white/75
+          bg-card/75
           text-xs
           px-3
           py-1

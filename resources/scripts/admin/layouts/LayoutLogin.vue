@@ -2,7 +2,7 @@
   <main class="min-h-screen bg-gray-50 px-5 py-12 flex items-center justify-center">
     <NotificationRoot />
     <div class="w-full max-w-md">
-      <section class="rounded-lg border border-gray-200 bg-white px-7 py-9 shadow-sm sm:p-10">
+      <section class="rounded-lg border border-gray-200 bg-card px-7 py-9 shadow-sm sm:p-10">
         <MainLogo v-if="!loginPageLogo" class="w-44 mb-8" />
         <img v-else :src="loginPageLogo" alt="Company logo" class="max-w-44 max-h-16 mb-8" />
         <h1 v-if="pageHeading" class="mb-3 text-2xl font-semibold text-gray-900">{{ pageHeading }}</h1>

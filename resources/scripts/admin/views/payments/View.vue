@@ -31,7 +31,7 @@
         pt-16
         pb-[6rem]
         ml-56
-        bg-white
+        bg-card
         xl:ml-64
         w-88
         xl:block

@@ -148,7 +148,7 @@ onSearched = debounce(onSearched, 500)
       pt-16
       pb-[6.4rem]
       ml-56
-      bg-white
+      bg-card
       xl:ml-64
       w-88
       xl:block

@@ -6,7 +6,7 @@
           class="
             relative
             overflow-hidden
-            bg-white
+            bg-card
             border-b border-gray-200
             shadow
             sm:rounded-lg
@@ -51,7 +51,7 @@
               <tr
                 v-for="placeRow in placeholderCount"
                 :key="placeRow"
-                :class="placeRow % 2 === 0 ? 'bg-white' : 'bg-gray-50'"
+                :class="placeRow % 2 === 0 ? 'bg-card' : 'bg-gray-50'"
               >
                 <td
                   v-for="column in columns"
@@ -75,7 +75,7 @@
               <tr
                 v-for="(row, index) in sortedRows"
                 :key="row.data?.id ?? index"
-                :class="index % 2 === 0 ? 'bg-white' : 'bg-gray-50'"
+                :class="index % 2 === 0 ? 'bg-card' : 'bg-gray-50'"
               >
                 <td
                   v-for="column in columns"
@@ -103,7 +103,7 @@
               justify-center
               w-full
               h-full
-              bg-white/60
+              bg-card/60
             "
           >
             <SpinnerIcon class="w-10 h-10 text-primary-500" />

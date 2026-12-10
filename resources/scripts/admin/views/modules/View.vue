@@ -1,6 +1,6 @@
 <template>
   <ModulePlaceholder v-if="isFetchingInitialData" />
-  <BasePage v-else class="bg-white">
+  <BasePage v-else class="bg-card">
     <BasePageHeader :title="moduleData.name">
       <BaseBreadcrumb>
         <BaseBreadcrumbItem :title="$t('general.home')" to="dashboard" />
@@ -178,7 +178,7 @@
         <div v-if="!moduleData.purchased">
           <RadioGroup v-model="selectedPlan">
             <RadioGroupLabel class="sr-only"> Pricing plans </RadioGroupLabel>
-            <div class="relative bg-white rounded-md -space-y-px">
+            <div class="relative bg-card rounded-md -space-y-px">
               <RadioGroupOption
                 v-for="(size, sizeIdx) in modulePrice"
                 :key="size.name"
@@ -203,13 +203,13 @@
                       :class="[
                         checked
                           ? 'bg-primary-600 border-transparent'
-                          : 'bg-white border-gray-300',
+                          : 'bg-card border-gray-300',
                         active ? 'ring-2 ring-offset-2 ring-primary-500' : '',
                         'h-4 w-4 rounded-full border flex items-center justify-center',
                       ]"
                       aria-hidden="true"
                     >
-                      <span class="rounded-full bg-white w-1.5 h-1.5" />
+                      <span class="rounded-full bg-card w-1.5 h-1.5" />
                     </span>
                     <RadioGroupLabel
                       as="span"

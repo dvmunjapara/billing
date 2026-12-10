@@ -83,11 +83,11 @@ const variantClass = computed(() => {
   return {
     'border-transparent shadow-xs text-white bg-primary-600 hover:bg-primary-700 focus:ring-primary-500':
       props.variant === 'primary',
-    'border-transparent text-primary-700 bg-primary-100 hover:bg-primary-200 focus:ring-primary-500':
+    'border-transparent text-primary-800 bg-primary-100 hover:bg-primary-200 focus:ring-primary-500':
       props.variant === 'secondary',
     'border-solid border-primary-500 font-normal transition ease-in-out duration-150 text-primary-500 hover:bg-primary-200 shadow-inner focus:ring-primary-500':
       props.variant == 'primary-outline',
-    'border-gray-200 text-gray-700 bg-white hover:bg-gray-50 focus:ring-primary-500 focus:ring-offset-0':
+    'border-gray-200 text-gray-700 bg-card hover:bg-gray-50 focus:ring-primary-500 focus:ring-offset-0':
       props.variant == 'white',
     'border-transparent shadow-xs text-white bg-red-600 hover:bg-red-700 focus:ring-red-500':
       props.variant === 'danger',
@@ -111,7 +111,7 @@ const iconLeftClass = computed(() => {
 const iconVariantClass = computed(() => {
   return {
     'text-white': props.variant === 'primary',
-    'text-primary-700': props.variant === 'secondary',
+    'text-primary-800': props.variant === 'secondary',
     'text-gray-700': props.variant === 'white',
     'text-gray-400': props.variant === 'gray',
   }

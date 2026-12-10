@@ -10,7 +10,7 @@
           <div
             class="
               w-full
-              bg-white/75
+              bg-card/75
               backdrop-filter backdrop-blur
               py-2
               px-4

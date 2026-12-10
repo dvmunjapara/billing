@@ -12,7 +12,7 @@
       border border-b-0 border-gray-200 border-solid
       cursor-pointer
       text-primary-400
-      bg-white
+      bg-card
     "
   >
     <BaseSwitchSection
@@ -33,7 +33,7 @@
       />
       <col style="width: 15%; min-width: 120px" />
     </colgroup>
-    <thead class="bg-white border border-gray-200 border-solid">
+    <thead class="bg-card border border-gray-200 border-solid">
       <tr>
         <th
           class="

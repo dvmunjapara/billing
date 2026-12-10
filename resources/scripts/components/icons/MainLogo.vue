@@ -1,10 +1,13 @@
 <template>
-  <svg viewBox="0 0 198 38" role="img" aria-label="Genesis Web">
-    <image :href="mark" width="38" height="38" />
-    <text x="46" y="27" fill="#202020" font-family="Poppins, sans-serif" font-size="23" font-weight="600">Genesis Web</text>
-  </svg>
+  <span class="billing-name">Billing</span>
 </template>
 
-<script setup>
-import mark from '$images/genesis-web-mark.png'
-</script>
+<style scoped>
+.billing-name {
+  color: var(--color-gray-900);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+</style>

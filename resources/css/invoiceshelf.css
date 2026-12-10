@@ -24,7 +24,7 @@
   --color-primary-800: var(--color-primary-800);
   --color-primary-900: var(--color-primary-900);
   --color-primary-950: var(--color-primary-950);
-  --color-black: #040405;
+  --color-black: var(--billing-foreground);
 }
 
 @theme {
@@ -95,4 +95,14 @@ html {
 
 .h-screen-ios {
     height: -webkit-fill-available;
+}
+
+@layer base {
+    input:where(:not([type=checkbox], [type=radio], [type=range], [type=color], [type=file], [type=submit], [type=button])),
+    select,
+    textarea {
+        background-color: var(--billing-input);
+        color: var(--billing-foreground);
+        border-color: var(--billing-border);
+    }
 }

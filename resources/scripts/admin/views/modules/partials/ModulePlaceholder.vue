@@ -1,6 +1,6 @@
 <template>
   <BaseContentPlaceholders rounded>
-    <BasePage class="bg-white">
+    <BasePage class="bg-card">
 
       <!-- Breadcrumb-->
       <BaseContentPlaceholdersText class="mt-4 h-8 w-40" :lines="1"/>

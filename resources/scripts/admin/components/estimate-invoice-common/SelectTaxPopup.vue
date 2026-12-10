@@ -44,7 +44,7 @@
             >
               <!-- Tax Search Input  -->
 
-              <div class="relative bg-white">
+              <div class="relative bg-card">
                 <div class="relative p-4">
                   <BaseInput
                     v-model="textSearch"

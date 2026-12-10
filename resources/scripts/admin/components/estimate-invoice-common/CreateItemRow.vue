@@ -1,5 +1,5 @@
 <template>
-  <tr class="box-border bg-white border border-gray-200 border-solid rounded-b">
+  <tr class="box-border bg-card border border-gray-200 border-solid rounded-b">
     <td colspan="5" class="p-0 text-left align-top">
       <table class="w-full">
         <colgroup>

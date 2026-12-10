@@ -32,7 +32,7 @@
           scrollbar-thumb-gray-300
           scrollbar-track-gray-100
           overflow-y-auto
-          bg-white
+          bg-card
           rounded-md
           mt-2
           shadow-lg

@@ -52,7 +52,7 @@
             <div
               :class="`inline-block
               align-middle
-              bg-white
+              bg-card
               rounded-lg
               text-left
               overflow-hidden

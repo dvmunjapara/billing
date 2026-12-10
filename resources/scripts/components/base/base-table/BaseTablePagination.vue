@@ -7,7 +7,7 @@
       justify-between
       px-4
       py-3
-      bg-white
+      bg-card
       border-t border-gray-200
       sm:px-6
     "
@@ -28,7 +28,7 @@
           text-sm
           font-medium
           text-gray-700
-          bg-white
+          bg-card
           border border-gray-300
           rounded-md
           hover:bg-gray-50
@@ -53,7 +53,7 @@
           text-sm
           font-medium
           text-gray-700
-          bg-white
+          bg-card
           border border-gray-300
           rounded-md
           hover:bg-gray-50
@@ -125,7 +125,7 @@
               text-sm
               font-medium
               text-gray-500
-              bg-white
+              bg-card
               border border-gray-300
               rounded-l-md
               hover:bg-gray-50
@@ -142,7 +142,7 @@
             :class="{
               'z-10 bg-primary-50 border-primary-500 text-primary-600':
                 isActive(1),
-              'bg-white border-gray-300 text-gray-500 hover:bg-gray-50':
+              'bg-card border-gray-300 text-gray-500 hover:bg-gray-50':
                 !isActive(1),
             }"
             class="
@@ -171,7 +171,7 @@
               text-sm
               font-medium
               text-gray-700
-              bg-white
+              bg-card
               border border-gray-300
             "
           >
@@ -184,7 +184,7 @@
             :class="{
               'z-10 bg-primary-50 border-primary-500 text-primary-600':
                 isActive(page),
-              'bg-white border-gray-300 text-gray-500 hover:bg-gray-50':
+              'bg-card border-gray-300 text-gray-500 hover:bg-gray-50':
                 !isActive(page),
               disabled: page === '...',
             }"
@@ -197,7 +197,7 @@
               text-sm
               font-medium
               text-gray-500
-              bg-white
+              bg-card
               border border-gray-300
               hover:bg-gray-50
               md:inline-flex
@@ -218,7 +218,7 @@
               text-sm
               font-medium
               text-gray-700
-              bg-white
+              bg-card
               border border-gray-300
             "
           >
@@ -231,7 +231,7 @@
             :class="{
               'z-10 bg-primary-50 border-primary-500 text-primary-600':
                 isActive(pagination.totalPages),
-              'bg-white border-gray-300 text-gray-500 hover:bg-gray-50':
+              'bg-card border-gray-300 text-gray-500 hover:bg-gray-50':
                 !isActive(pagination.totalPages),
             }"
             class="
@@ -259,7 +259,7 @@
               text-sm
               font-medium
               text-gray-500
-              bg-white
+              bg-card
               border border-gray-300
               rounded-r-md
               hover:bg-gray-50

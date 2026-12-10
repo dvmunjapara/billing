@@ -2,7 +2,7 @@
   <div>
     <div
       v-if="dashboardStore.isDashboardDataLoaded"
-      class="grid grid-cols-10 mt-8 bg-white rounded shadow"
+      class="grid grid-cols-10 mt-8 bg-card rounded shadow"
     >
       <!-- Chart -->
       <div
@@ -81,7 +81,7 @@
               font-semibold
               leading-8
               lg:text-2xl
-              text-green-400
+              text-[var(--billing-chart-5)]
             "
           >
             <BaseFormatMoney
@@ -132,7 +132,7 @@
               font-semibold
               leading-8
               lg:text-2xl
-              text-primary-500
+              text-[var(--billing-chart-2)]
             "
           >
             <BaseFormatMoney

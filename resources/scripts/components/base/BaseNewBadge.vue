@@ -1,7 +1,7 @@
 <template>
   <span
     :class="[
-      sucess ? 'bg-green-100 text-green-700 ' : 'bg-red-100 text-red-700',
+      sucess ? 'bg-green-500/20 text-green-200 ' : 'bg-red-500/20 text-red-200',
       'px-2 py-1 text-sm font-normal text-center uppercase',
     ]"
   >

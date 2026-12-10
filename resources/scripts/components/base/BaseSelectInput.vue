@@ -27,7 +27,7 @@
           pl-3
           pr-10
           text-left
-          bg-white
+          bg-card
           border border-gray-200
           rounded-md
           shadow-xs
@@ -82,7 +82,7 @@
             mt-1
             overflow-auto
             text-base
-            bg-white
+            bg-card
             rounded-md
             shadow-lg
             max-h-60

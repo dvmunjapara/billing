@@ -295,7 +295,7 @@ onSearched = debounce(onSearched, 500)
         pt-16
         pb-[6.4rem]
         ml-56
-        bg-white
+        bg-card
         xl:ml-64
         w-88
         xl:block
@@ -507,7 +507,7 @@ onSearched = debounce(onSearched, 500)
         class="
           flex-1
           border border-gray-400 border-solid
-          bg-white
+          bg-card
           rounded-md
           frame-style
         "

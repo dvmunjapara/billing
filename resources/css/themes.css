@@ -1,27 +1,52 @@
-/* Better Light Theme Supabase: neutral surfaces with a green interaction accent. */
+/* Dark palette from tweakcn's Better Light Theme Supabase. */
 :root {
-    --color-primary-50: #f1faf5;
-    --color-primary-100: #ddf3e6;
-    --color-primary-200: #b9e8cd;
-    --color-primary-300: #83d6a8;
-    --color-primary-400: #45ae79;
-    --color-primary-500: oklch(0.5568 0.1355 155.812);
-    --color-primary-600: #157045;
-    --color-primary-700: #125b39;
-    --color-primary-800: #104a2f;
-    --color-primary-900: #103c28;
-    --color-primary-950: #082417;
+    color-scheme: dark;
+    --billing-background: oklch(0.1822 0 0);
+    --billing-foreground: oklch(0.9288 0.0126 255.5078);
+    --billing-card: oklch(0.2046 0 0);
+    --billing-popover: oklch(0.2603 0 0);
+    --billing-secondary: oklch(0.2603 0 0);
+    --billing-muted: oklch(0.2393 0 0);
+    --billing-muted-foreground: oklch(0.7122 0 0);
+    --billing-border: oklch(0.2809 0 0);
+    --billing-input: oklch(0.2603 0 0);
+    --billing-primary: oklch(0.5568 0.1355 155.8120);
+    --billing-primary-foreground: oklch(0.9213 0.0135 167.1556);
+    --billing-chart-2: oklch(0.7137 0.1434 254.6240);
+    --billing-chart-5: oklch(0.7845 0.1325 181.9120);
+    --billing-destructive: oklch(0.3123 0.0852 29.7877);
+
+    --color-primary-50: color-mix(in oklch, var(--billing-primary) 12%, var(--billing-card));
+    --color-primary-100: color-mix(in oklch, var(--billing-primary) 22%, var(--billing-card));
+    --color-primary-200: color-mix(in oklch, var(--billing-primary) 36%, var(--billing-card));
+    --color-primary-300: var(--billing-primary);
+    --color-primary-400: var(--billing-chart-5);
+    --color-primary-500: var(--billing-chart-5);
+    --color-primary-600: var(--billing-primary);
+    --color-primary-700: color-mix(in oklch, var(--billing-primary) 85%, black);
+    --color-primary-800: oklch(0.8003 0.1821 151.7110);
+    --color-primary-900: oklch(0.9213 0.0135 167.1556);
+    --color-primary-950: oklch(0.9213 0.0135 167.1556);
 }
 
 @theme {
-    --color-gray-50: oklch(0.9911 0 0);
-    --color-gray-100: oklch(0.9461 0 0);
-    --color-gray-200: oklch(0.9037 0 0);
-    --color-gray-300: oklch(0.82 0 0);
-    --color-gray-400: oklch(0.64 0 0);
-    --color-gray-500: oklch(0.5452 0 0);
-    --color-gray-600: oklch(0.4386 0 0);
-    --color-gray-700: oklch(0.35 0 0);
-    --color-gray-800: oklch(0.2435 0 0);
-    --color-gray-900: oklch(0.2046 0 0);
+    --color-gray-50: var(--billing-background);
+    --color-gray-100: var(--billing-muted);
+    --color-gray-200: var(--billing-border);
+    --color-gray-300: oklch(0.3132 0 0);
+    --color-gray-400: oklch(0.6301 0 0);
+    --color-gray-500: var(--billing-muted-foreground);
+    --color-gray-600: oklch(0.7348 0 0);
+    --color-gray-700: oklch(0.9213 0.0135 167.1556);
+    --color-gray-800: oklch(0.9213 0.0135 167.1556);
+    --color-gray-900: var(--billing-foreground);
+    --color-input: var(--billing-input);
+    --color-card: var(--billing-card);
+}
+
+@layer base {
+    body {
+        color: var(--billing-foreground);
+        background-color: var(--billing-background);
+    }
 }

@@ -46,7 +46,7 @@
         pt-16
         pb-[6.4rem]
         ml-56
-        bg-white
+        bg-card
         xl:ml-64
         w-88
         xl:block
@@ -267,7 +267,7 @@
           flex-1
           border border-gray-400 border-solid
           rounded-md
-          bg-white
+          bg-card
           frame-style
         "
       />
