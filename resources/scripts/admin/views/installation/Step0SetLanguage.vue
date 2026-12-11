@@ -1,7 +1,7 @@
 <template>
   <BaseWizardStep
     :title="$t('wizard.install_language.title')"
-    :description="$t('wizard.install_language.description')"
+    :description="$t('wizard.install_language.description', { appName })"
   >
     <div class="w-full">
       <div class="mb-6">
@@ -42,6 +42,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { ref, onMounted } from 'vue'
 import { useInstallationStore } from '@/scripts/admin/stores/installation.js'
 

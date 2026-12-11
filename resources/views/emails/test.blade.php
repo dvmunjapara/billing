@@ -1,5 +1,5 @@
 @component('mail::message')
-# Test Email from InvoiceShelf
+# {{ __('mail_test_heading', ['app' => config('app.name')]) }}
 
 {{ $my_message }}
 

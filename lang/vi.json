@@ -931,7 +931,7 @@
       "tax_id": "Mã số thuế",
       "vat_id": "Mã số thuế VAT",
       "company_logo": "Logo công ty",
-      "section_description": "Thông tin về công ty của bạn sẽ được hiển thị trên hóa đơn, ước tính và các tài liệu khác do InvoiceShelf tạo.",
+      "section_description": "Thông tin về công ty của bạn sẽ được hiển thị trên hóa đơn, ước tính và các tài liệu khác do {appName} tạo.",
       "phone": "Điện thoại",
       "country": "Quốc gia",
       "state": "Tiểu bang",
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Tỷ giá ngoại tệ",
       "title": "Sửa lỗi tỉ giá đối hoái",
-      "description": "Vui lòng nhập tỷ giá hối đoái của tất cả các loại tiền tệ được đề cập dưới đây để giúp InvoiceShelf tính toán chính xác các khoản tiền trong {currency}.",
+      "description": "Vui lòng nhập tỷ giá hối đoái của tất cả các loại tiền tệ được đề cập dưới đây để giúp {appName} tính toán chính xác các khoản tiền trong {currency}.",
       "drivers": "Trình điều khiển",
       "new_driver": "Thêm nhà cung cấp mới",
       "edit_driver": "Chỉnh sửa trình điều khiển",
@@ -1208,7 +1208,7 @@
       "title": "Các loại thuế",
       "add_tax": "Thêm thuế",
       "edit_tax": "Chỉnh sửa thuế",
-      "description": "Bạn có thể thêm hoặc bớt thuế tùy ý. InvoiceShelf hỗ trợ Thuế đối với các mặt hàng riêng lẻ cũng như trên hóa đơn.",
+      "description": "Bạn có thể thêm hoặc bớt thuế tùy ý. {appName} hỗ trợ Thuế đối với các mặt hàng riêng lẻ cũng như trên hóa đơn.",
       "add_new_tax": "Thêm thuế mới",
       "tax_settings": "Cài đặt thuế",
       "tax_per_item": "Thuế mỗi mặt hàng",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "Cập nhật ứng dụng",
-      "description": "Bạn có thể dễ dàng cập nhật InvoiceShelf bằng cách kiểm tra bản cập nhật mới bằng cách nhấp vào nút bên dưới",
+      "description": "Bạn có thể dễ dàng cập nhật {appName} bằng cách kiểm tra bản cập nhật mới bằng cách nhấp vào nút bên dưới",
       "check_update": "Kiểm tra cập nhật",
       "insider_consent": "Opt-in for Insider releases. Recommended for testing purposes only.",
       "avail_update": "Cập nhật mới có sẵn",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "Đĩa tập tin | Đĩa Tệp",
-      "description": "Theo mặc định, InvoiceShelf sẽ sử dụng đĩa cục bộ của bạn để lưu các bản sao lưu, ảnh đại diện và các tệp hình ảnh khác. Bạn có thể định cấu hình nhiều hơn một trình điều khiển đĩa như DigitalOcean, S3 và Dropbox theo sở thích của mình.",
+      "description": "Theo mặc định, {appName} sẽ sử dụng đĩa cục bộ của bạn để lưu các bản sao lưu, ảnh đại diện và các tệp hình ảnh khác. Bạn có thể định cấu hình nhiều hơn một trình điều khiển đĩa như DigitalOcean, S3 và Dropbox theo sở thích của mình.",
       "created_at": "được tạo ra tại",
       "dropbox": "dropbox",
       "name": "Tên",
@@ -1467,7 +1467,7 @@
     "skip": "Nhảy",
     "install_language": {
       "title": "Choose your language",
-      "description": "Select language wizard to install InvoiceShelf"
+      "description": "Select language wizard to install {appName}"
     },
     "database": {
       "database": "URL trang web",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Xác minh miền",
-      "desc": "InvoiceShelf sử dụng xác thực dựa trên phiên làm việc, điều này yêu cầu xác minh miền vì lý do bảo mật. Vui lòng nhập miền mà bạn sẽ truy cập ứng dụng web của mình.",
+      "desc": "{appName} sử dụng xác thực dựa trên phiên làm việc, điều này yêu cầu xác minh miền vì lý do bảo mật. Vui lòng nhập miền mà bạn sẽ truy cập ứng dụng web của mình.",
       "app_domain": "Miền ứng dụng",
       "verify_now": "Xác minh ngay",
       "success": "Xác minh miền thành công.",
@@ -1527,7 +1527,7 @@
       "system_req": "Yêu cầu Hệ thống",
       "php_req_version": "Php (yêu cầu phiên bản {version})",
       "check_req": "Kiểm tra yêu cầu",
-      "system_req_desc": "InvoiceShelf cần một số yêu cầu máy chủ. Đảm bảo rằng máy chủ của bạn có phiên bản php thích hợp và các tiện ích mở rộng đuợc đề cập ở phần dưới."
+      "system_req_desc": "{appName} cần một số yêu cầu máy chủ. Đảm bảo rằng máy chủ của bạn có phiên bản php thích hợp và các tiện ích mở rộng đuợc đề cập ở phần dưới."
     },
     "errors": {
       "migrate_failed": "Di chuyển không thành công",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Số điện thoại không hợp lệ",
-    "invalid_url": "Url không hợp lệ (ví dụ: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Url không hợp lệ (ví dụ: invoiceshelf.com)",
+    "invalid_url": "Url không hợp lệ (ví dụ: https://example.com)",
+    "invalid_domain_url": "Url không hợp lệ (ví dụ: example.com)",
     "required": "Lĩnh vực được yêu cầu",
     "email_incorrect": "Email không chính xác.",
     "email_already_taken": "Lá thư đã được lấy đi.",

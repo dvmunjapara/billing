@@ -1,7 +1,7 @@
 <template>
   <BaseWizardStep
     :title="$t('wizard.verify_domain.title')"
-    :description="$t('wizard.verify_domain.desc')"
+    :description="$t('wizard.verify_domain.desc', { appName })"
   >
     <div class="w-full">
       <BaseInputGroup
@@ -43,6 +43,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { required, helpers } from '@vuelidate/validators'
 import useVuelidate from '@vuelidate/core'
 import { ref, inject, computed, reactive } from 'vue'

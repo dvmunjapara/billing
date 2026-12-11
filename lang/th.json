@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "ดิสก์แฟ้ม | ไฟล์ดิสก์",
-      "description": "โดยค่าเริ่มต้น InvoiceShelf จะใช้ดิสก์ภายในเครื่องของคุณสำหรับการบันทึกข้อมูลสำรอง, avatar และไฟล์ภาพอื่น ๆคุณสามารถกำหนดค่าไดร์เวอร์ดิสก์ได้มากกว่าหนึ่งรายการ เช่น DigitalOcean, S3 และ Dropbox ตามความต้องการของคุณ",
+      "description": "โดยค่าเริ่มต้น {appName} จะใช้ดิสก์ภายในเครื่องของคุณสำหรับการบันทึกข้อมูลสำรอง, avatar และไฟล์ภาพอื่น ๆคุณสามารถกำหนดค่าไดร์เวอร์ดิสก์ได้มากกว่าหนึ่งรายการ เช่น DigitalOcean, S3 และ Dropbox ตามความต้องการของคุณ",
       "created_at": "สร้างที่",
       "dropbox": "ดรอบ็อกซ์",
       "name": "ชื่อ",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " เปิดใช้งานนี้, หากคุณต้องการบันทึกสำเนาของแต่ละใบวางบิล, ใบเสนอราคาและการชำระเงินใบเสร็จรับเงิน PDF บนดิสก์เริ่มต้นของคุณโดยอัตโนมัติ.การเปิดใช้ตัวเลือกนี้จะลดเวลาในการโหลดเมื่อดูไฟล์ PDF",
       "select_disk": "เลือกดิสก์",
       "disk_settings": "การตั้งค่าดิสก์",
-      "confirm_delete": "ไฟล์และโฟลเดอร์ที่มีอยู่ในดิสก์ที่ระบุจะไม่ได้รับผลกระทบ แต่การกำหนดค่าดิสก์ของคุณจะถูกลบออกจาก InvoiceShelf",
+      "confirm_delete": "ไฟล์และโฟลเดอร์ที่มีอยู่ในดิสก์ที่ระบุจะไม่ได้รับผลกระทบ แต่การกำหนดค่าดิสก์ของคุณจะถูกลบออกจาก {appName}",
       "action": "จัดการ",
       "edit_file_disk": "แก้ไขดิสก์แฟ้ม",
       "success_create": "ดิสก์ที่เพิ่มเรียบร้อยแล้ว",
@@ -1467,7 +1467,7 @@
     "skip": "ข้าม",
     "install_language": {
       "title": "Choose your language",
-      "description": "Select language wizard to install InvoiceShelf"
+      "description": "Select language wizard to install {appName}"
     },
     "database": {
       "database": "URL ของไซต์และฐานข้อมูล",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "หมายเลขโทรศัพท์ไม่ถูกต้อง",
-    "invalid_url": "URL ไม่ถูกต้อง (เช่น http://www.invoiceshelf.com)",
-    "invalid_domain_url": "URL ไม่ถูกต้อง (เช่น: invoiceshelf.com)",
+    "invalid_url": "URL ไม่ถูกต้อง (เช่น https://example.com)",
+    "invalid_domain_url": "URL ไม่ถูกต้อง (เช่น: example.com)",
     "required": "ต้องกรอกข้อมูล",
     "email_incorrect": "อีเมลไม่ถูกต้อง",
     "email_already_taken": "อีเมลถูกถ่ายไปแล้ว",

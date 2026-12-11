@@ -61,12 +61,10 @@ I
 
       <div
         v-if="!customerLogo"
-        class="flex items-center justify-center mt-4 text-gray-500 font-normal"
+        class="mt-4 flex items-center justify-center gap-2 text-sm text-gray-500"
       >
-        Powered by
-        <a href="https://invoiceshelf.com" target="_blank">
-          <img :src="getLogo()" class="h-4 ml-1 mb-1" />
-        </a>
+        {{ $t('general.powered_by') }}
+        <MainLogo />
       </div>
     </div>
   </div>
@@ -74,9 +72,10 @@ I
 
 <script setup>
 import http from '@/scripts/http'
-import { ref, reactive, computed, onMounted } from 'vue'
+import { ref, computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import InvoiceInformationCard from '@/scripts/components/InvoiceInformationCard.vue'
+import MainLogo from '@/scripts/components/icons/MainLogo.vue'
 
 let invoiceData = ref(null)
 const route = useRoute()
@@ -92,11 +91,6 @@ async function loadInvoice() {
 const shareableLink = computed(() => {
   return route.path + '?pdf'
 })
-
-function getLogo() {
-  const imgUrl = new URL('$images/logo-gray.png', import.meta.url)
-  return imgUrl
-}
 
 const customerLogo = computed(() => {
   if (window.customer_logo) {

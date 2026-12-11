@@ -739,7 +739,7 @@
     "no_reviews_found": "¡Este módulo aún no tiene reseñas!",
     "module_not_purchased": "Módulo no comprado",
     "module_not_found": "Módulo no encontrado",
-    "version_not_supported": "This module version doesn't support the current version of InvoiceShelf",
+    "version_not_supported": "This module version doesn't support the current version of {appName}",
     "last_updated": "Actualizado",
     "connect_installation": "Conecte su instalación",
     "api_token_description": "Inicie sesión en {url} y conecte esta instalación introduciendo el token de API. Los módulos comprados aparecerán aquí después de establecer la conexión.",
@@ -931,7 +931,7 @@
       "tax_id": "Número de identificación fiscal",
       "vat_id": "Número de IVA",
       "company_logo": "Logo de la compañía",
-      "section_description": "Información sobre su empresa que se mostrará en las facturas, presupuestos y otros documentos creados por InvoiceShelf.",
+      "section_description": "Información sobre su empresa que se mostrará en las facturas, presupuestos y otros documentos creados por {appName}.",
       "phone": "Teléfono",
       "country": "País",
       "state": "Estado",
@@ -1146,9 +1146,9 @@
       "email": "Enviar notificaciones a",
       "description": "¿Qué notificaciones por correo electrónico le gustaría recibir cuando algo cambia?",
       "invoice_viewed": "Factura vista",
-      "invoice_viewed_desc": "Cuando su cliente vio la factura enviada a través del panel de control de InvoiceShelf.",
+      "invoice_viewed_desc": "Cuando su cliente vio la factura enviada a través del panel de control de {appName}.",
       "estimate_viewed": "Presupuesto visto",
-      "estimate_viewed_desc": "Cuando su cliente vio el presupuesto enviado a través del panel de control de InvoiceShelf.",
+      "estimate_viewed_desc": "Cuando su cliente vio el presupuesto enviado a través del panel de control de {appName}.",
       "save": "Guardar",
       "email_save_message": "Correo electrónico guardado con éxito",
       "please_enter_email": "Por favor, introduzca su correo electrónico"
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Tasa de cambio",
       "title": "Solucionar problemas de cambio de moneda",
-      "description": "Por favor, selecciona un tipo de cambio para todas las monedas mencionadas a continuación para ayudar a InvoiceShelf a calcular correctamente las cantidades en {currency}.",
+      "description": "Por favor, selecciona un tipo de cambio para todas las monedas mencionadas a continuación para ayudar a {appName} a calcular correctamente las cantidades en {currency}.",
       "drivers": "Controladores",
       "new_driver": "Añadir nuevo proveedor",
       "edit_driver": "Editar proveedor",
@@ -1208,7 +1208,7 @@
       "title": "Tipos de impuestos",
       "add_tax": "Agregar impuesto",
       "edit_tax": "Editar impuesto",
-      "description": "Puede agregar o eliminar impuestos a su gusto. InvoiceShelf admite impuestos sobre artículos individuales, así como sobre la factura.",
+      "description": "Puede agregar o eliminar impuestos a su gusto. {appName} admite impuestos sobre artículos individuales, así como sobre la factura.",
       "add_new_tax": "Agregar nuevo impuesto",
       "tax_settings": "Configuraciones de impuestos",
       "tax_per_item": "Impuesto por artículo",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "Actualizar aplicación",
-      "description": "Puedes actualizar InvoiceShelf fácilmente comprobando si existe una nueva actualización haciendo clic en el botón de abajo",
+      "description": "Puedes actualizar {appName} fácilmente comprobando si existe una nueva actualización haciendo clic en el botón de abajo",
       "check_update": "Buscar actualizaciones",
       "insider_consent": "Opt-in para versiones anticipadas. Recomendado sólo para fines de prueba.",
       "avail_update": "Nueva actualización disponible",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "Disco de archivos | Discos de archivos",
-      "description": "Por defecto, InvoiceShelf utilizará su disco local para guardar copias de seguridad, avatar y otros archivos de imagen. Puede configurar varios controladores de disco como DigitalOcean, S3 y Dropbox según sus preferencias.",
+      "description": "Por defecto, {appName} utilizará su disco local para guardar copias de seguridad, avatar y otros archivos de imagen. Puede configurar varios controladores de disco como DigitalOcean, S3 y Dropbox según sus preferencias.",
       "created_at": "creado el",
       "dropbox": "dropbox",
       "name": "Nombre",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " Habilite esto, si desea guardar automáticamente una copia en formato pdf de cada factura, cálculo y recibo de pago en su disco predeterminado. Al activar esta opción, se reducirá el tiempo de carga al visualizar los archivos PDFs.",
       "select_disk": "Seleccionar Disco",
       "disk_settings": "Configuración del disco",
-      "confirm_delete": "Los archivos y carpetas existentes en el disco especificado no se verán afectados, pero su configuración de disco será eliminada de InvoiceShelf",
+      "confirm_delete": "Los archivos y carpetas existentes en el disco especificado no se verán afectados, pero su configuración de disco será eliminada de {appName}",
       "action": "Acción",
       "edit_file_disk": "Editar disco de ficheros",
       "success_create": "Disco añadido satisfactoriamente",
@@ -1467,7 +1467,7 @@
     "skip": "Saltar",
     "install_language": {
       "title": "Elige tu idioma",
-      "description": "Selecciona el asistente de idioma para instalar InvoiceShelf"
+      "description": "Selecciona el asistente de idioma para instalar {appName}"
     },
     "database": {
       "database": "URL del sitio y base de datos",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Verificación de dominio",
-      "desc": "InvoiceShelf utiliza la autenticación basada en Sesión que requiere verificación de dominio por motivos de seguridad. Por favor, introduzca el dominio en el que accederá a su aplicación web.",
+      "desc": "{appName} utiliza la autenticación basada en Sesión que requiere verificación de dominio por motivos de seguridad. Por favor, introduzca el dominio en el que accederá a su aplicación web.",
       "app_domain": "Dominio de aplicación",
       "verify_now": "Verificar ahora",
       "success": "Dominio verificado correctamente.",
@@ -1527,7 +1527,7 @@
       "system_req": "Requisitos del sistema",
       "php_req_version": "Php (versión {version} necesario)",
       "check_req": "Consultar requisitos",
-      "system_req_desc": "InvoiceShelf tiene algunos requisitos de servidor. Asegúrese de que su servidor tenga la versión de php requerida y todas las extensiones mencionadas a continuación."
+      "system_req_desc": "{appName} tiene algunos requisitos de servidor. Asegúrese de que su servidor tenga la versión de php requerida y todas las extensiones mencionadas a continuación."
     },
     "errors": {
       "migrate_failed": "La migración falló",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Numero de telefono invalido",
-    "invalid_url": "URL no válida (por ejemplo, http://www.invoiceshelf.com)",
-    "invalid_domain_url": "URL no válida (por ejemplo, invoiceshelf.com)",
+    "invalid_url": "URL no válida (por ejemplo, https://example.com)",
+    "invalid_domain_url": "URL no válida (por ejemplo, example.com)",
     "required": "Se requiere campo",
     "email_incorrect": "Email incorrecto.",
     "email_already_taken": "Este email ya está en uso",

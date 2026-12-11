@@ -3,7 +3,7 @@
 
   <BaseSettingCard
     :title="$t('settings.backup.title', 1)"
-    :description="$t('settings.backup.description')"
+    :description="$t('settings.backup.description', { appName })"
   >
     <template #action>
       <BaseButton variant="primary-outline" @click="onCreateNewBackup">
@@ -68,6 +68,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { useBackupStore } from '@/scripts/admin/stores/backup'
 import { computed, ref, reactive, onMounted } from 'vue'
 import { useI18n } from 'vue-i18n'

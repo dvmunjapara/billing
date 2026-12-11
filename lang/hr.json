@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Tečaj",
       "title": "Fix Currency Exchange issues",
-      "description": "Please enter exchange rate of all the currencies mentioned below to help InvoiceShelf properly calculate the amounts in {currency}.",
+      "description": "Please enter exchange rate of all the currencies mentioned below to help {appName} properly calculate the amounts in {currency}.",
       "drivers": "Drivers",
       "new_driver": "Add New Provider",
       "edit_driver": "Edit Provider",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "Ažuriraj aplikaciju",
-      "description": "Lako možeš ažurirati InvoiceShelf tako da napraviš provjeru novih verzija klikom na polje ispod",
+      "description": "Lako možeš ažurirati {appName} tako da napraviš provjeru novih verzija klikom na polje ispod",
       "check_update": "Provjeri ažuriranost",
       "insider_consent": "Omogući testne verzije.",
       "avail_update": "Dostupna je nova verzija",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "Disk | Diskovi",
-      "description": "Zadano ponašanje je da InvoiceShelf koristi lokalni disk za čuvanje backupa, avatara i ostalih slika. Možete podesiti više od jednog disk drajvera od provajdera poput DigitalOcean, S3 i Dropbox po vašoj želji.",
+      "description": "Zadano ponašanje je da {appName} koristi lokalni disk za čuvanje backupa, avatara i ostalih slika. Možete podesiti više od jednog disk drajvera od provajdera poput DigitalOcean, S3 i Dropbox po vašoj želji.",
       "created_at": "datum kreiranja",
       "dropbox": "Dropbox",
       "name": "Naziv",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " Uključite ovo ako želite da spremite kopiju PDF fajla svake Fakture, Ponude i Uplate na vaš zadani disk automatski. Uključivanjem ove opcije smanjujete vrijeme učitavanja pregleda PDF fajlova.",
       "select_disk": "Izaberi Disk",
       "disk_settings": "Disk Postavke",
-      "confirm_delete": "Ovo neće utjecati na vaše postojeće fajlove i foldere na navedenom disku, ali će se konfiguracija vašeg diska izbrisati iz InvoiceShelfa.",
+      "confirm_delete": "Ovo neće utjecati na vaše postojeće fajlove i foldere na navedenom disku, ali će se konfiguracija vašeg diska izbrisati iz {appName}a.",
       "action": "Radnja",
       "edit_file_disk": "Izmjeni File Disk",
       "success_create": "Disk uspješno dodan",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Provjera domene",
-      "desc": "InvoiceShelf uses Session based authentication which requires domain verification for security purposes. Please enter the domain on which you will be accessing your web application.",
+      "desc": "{appName} uses Session based authentication which requires domain verification for security purposes. Please enter the domain on which you will be accessing your web application.",
       "app_domain": "Domena aplikacije",
       "verify_now": "Provjera",
       "success": "Provjera domene uspješna.",
@@ -1527,7 +1527,7 @@
       "system_req": "Sistemski zahtjevi",
       "php_req_version": "Zahtjeva PHP verziju {version} ",
       "check_req": "Provjeri zahtjeve",
-      "system_req_desc": "InvoiceShelf ima nekoliko zahtjeva za server. Provjeri da li tvoj server ima potrebnu verziju PHP-a i sva navedena proširenja navedena u nastavku"
+      "system_req_desc": "{appName} ima nekoliko zahtjeva za server. Provjeri da li tvoj server ima potrebnu verziju PHP-a i sva navedena proširenja navedena u nastavku"
     },
     "errors": {
       "migrate_failed": "Neuspješno migriranje",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Pogrešan Broj Telefona",
-    "invalid_url": "Nevažeći URL (primer: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Pogrešan URL (primjer: invoiceshelf.com)",
+    "invalid_url": "Nevažeći URL (primer: https://example.com)",
+    "invalid_domain_url": "Pogrešan URL (primjer: example.com)",
     "required": "Obavezno polje",
     "email_incorrect": "Pogrešan E-mail",
     "email_already_taken": "Navedeni E-mail je zauzet",

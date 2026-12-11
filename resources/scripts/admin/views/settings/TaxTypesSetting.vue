@@ -1,7 +1,7 @@
 <template>
   <BaseSettingCard
     :title="$t('settings.tax_types.title')"
-    :description="$t('settings.tax_types.description')"
+    :description="$t('settings.tax_types.description', { appName })"
   >
     <TaxTypeModal />
 
@@ -72,6 +72,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { useTaxTypeStore } from '@/scripts/admin/stores/tax-type'
 import { useModalStore } from '@/scripts/stores/modal'
 import { computed, reactive, ref, inject } from 'vue'

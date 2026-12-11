@@ -739,7 +739,7 @@
     "no_reviews_found": "Det finns inga recensioner för den här modulen ännu!",
     "module_not_purchased": "Modul ej köpt",
     "module_not_found": "Modulen hittades inte",
-    "version_not_supported": "This module version doesn't support the current version of InvoiceShelf",
+    "version_not_supported": "This module version doesn't support the current version of {appName}",
     "last_updated": "Senast Uppdaterad",
     "connect_installation": "Anslut din installation",
     "api_token_description": "Logga in på {url} och anslut den här installationen genom att ange API-token. Dina köpta moduler kommer att visas här när anslutningen är etablerad.",
@@ -931,7 +931,7 @@
       "tax_id": "Momsnummer",
       "vat_id": "Organisationsnummer",
       "company_logo": "Företagslogga",
-      "section_description": "Information om ditt företags som kommer visas på fakturor, offerter och andra dokument skapade av InvoiceShelf.",
+      "section_description": "Information om ditt företags som kommer visas på fakturor, offerter och andra dokument skapade av {appName}.",
       "phone": "Telefon",
       "country": "Land",
       "state": "Kommun",
@@ -1146,9 +1146,9 @@
       "email": "Skicka notifiering till",
       "description": "Vilka notifieringar vill du ha via epost när något ändras?",
       "invoice_viewed": "Faktura kollad",
-      "invoice_viewed_desc": "När din kund kollar fakturan via invoiceshelfs översikt.",
+      "invoice_viewed_desc": "När din kund kollar fakturan via {appName}s översikt.",
       "estimate_viewed": "Betalförslag kollad",
-      "estimate_viewed_desc": "När din kund kollar betalförslag via invoiceshelfs översikt.",
+      "estimate_viewed_desc": "När din kund kollar betalförslag via {appName}s översikt.",
       "save": "Spara",
       "email_save_message": "Epost sparades",
       "please_enter_email": "Ange e-postadress"
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Växelkurser",
       "title": "Fixa valutaväxlingsproblem",
-      "description": "Ange växelkurs för alla valutor som nämns nedan för att hjälpa InvoiceShelf att beräkna beloppen i {currency} ordentligt.",
+      "description": "Ange växelkurs för alla valutor som nämns nedan för att hjälpa {appName} att beräkna beloppen i {currency} ordentligt.",
       "drivers": "Leverantörer",
       "new_driver": "Lägg till ny leverantör",
       "edit_driver": "Redigera leverantör",
@@ -1208,7 +1208,7 @@
       "title": "Momssatser",
       "add_tax": "Lägg till moms",
       "edit_tax": "Ändra moms",
-      "description": "Du kan lägga till och ta bort momssatser som du vill. InvoiceShelf har stöd för moms per artikel men även per faktura.",
+      "description": "Du kan lägga till och ta bort momssatser som du vill. {appName} har stöd för moms per artikel men även per faktura.",
       "add_new_tax": "Lägg till ny momssats",
       "tax_settings": "Momssattsinställningar",
       "tax_per_item": "Moms per artikel",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "Uppdatera applikationen",
-      "description": "Du kan enkelt uppdatera InvoiceShelf genom att söka efter uppdateringar via knappen nedan",
+      "description": "Du kan enkelt uppdatera {appName} genom att söka efter uppdateringar via knappen nedan",
       "check_update": "Sök efter uppdateringar",
       "insider_consent": "Opt-in for Insider releases. Recommended for testing purposes only.",
       "avail_update": "Uppdatering är tillgänglig",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "Lagring | Lagringar",
-      "description": "InvoiceShelf använder din lokala disk som standard för att spara säkerhetskopior, avatarer och andra bildfiler. Du kan ställa in fler lagringsenheter såsom DigitalOcean, S3 och Dropbox beroende av ditt behov.",
+      "description": "{appName} använder din lokala disk som standard för att spara säkerhetskopior, avatarer och andra bildfiler. Du kan ställa in fler lagringsenheter såsom DigitalOcean, S3 och Dropbox beroende av ditt behov.",
       "created_at": "skapad den",
       "dropbox": "Dropbox",
       "name": "Namn",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " Aktivera detta om du vill ha en kopia av varje faktura, offert, och betalningskvitto som PDF på din standarddisk automatiskt. Aktiverar du denna funktion så kommer laddtiderna för visning av PDFer minskas.",
       "select_disk": "Välj Disk",
       "disk_settings": "Diskinställningar",
-      "confirm_delete": "Dina existerande filer och kataloger på den valda disken kommer inte påverkas men inställningarna för disken raderas från InvoiceShelf",
+      "confirm_delete": "Dina existerande filer och kataloger på den valda disken kommer inte påverkas men inställningarna för disken raderas från {appName}",
       "action": "Handling",
       "edit_file_disk": "Ändra disk",
       "success_create": "Disk skapades",
@@ -1467,7 +1467,7 @@
     "skip": "Hoppa över",
     "install_language": {
       "title": "Choose your language",
-      "description": "Select language wizard to install InvoiceShelf"
+      "description": "Select language wizard to install {appName}"
     },
     "database": {
       "database": "Sidans URL & Databas",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Verifiering av domän",
-      "desc": "InvoiceShelf använder Sessionsbaserad autentisering som kräver domänverifiering för säkerhetsändamål. Ange den domän som du kommer att använda för din webbapplikation.",
+      "desc": "{appName} använder Sessionsbaserad autentisering som kräver domänverifiering för säkerhetsändamål. Ange den domän som du kommer att använda för din webbapplikation.",
       "app_domain": "Appens Domän",
       "verify_now": "Verifiera nu",
       "success": "Domänverifiering lyckades.",
@@ -1527,7 +1527,7 @@
       "system_req": "Systemkrav",
       "php_req_version": "Php (version {version} krävs)",
       "check_req": "Kontrollera krav",
-      "system_req_desc": "InvoiceShelf har några krav på din server. Kontrollera att din server har den nödvändiga versionen av PHP och alla tillägg som nämns nedan."
+      "system_req_desc": "{appName} har några krav på din server. Kontrollera att din server har den nödvändiga versionen av PHP och alla tillägg som nämns nedan."
     },
     "errors": {
       "migrate_failed": "Migration misslyckades",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Ogiltigt telefonnummer",
-    "invalid_url": "Felaktig url (ex: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Felaktig url (ex: invoiceshelf.com)",
+    "invalid_url": "Felaktig url (ex: https://example.com)",
+    "invalid_domain_url": "Felaktig url (ex: example.com)",
     "required": "Fältet är tvingande",
     "email_incorrect": "Felaktig e-postadress.",
     "email_already_taken": "Denna epostadress finns redan.",

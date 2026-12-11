@@ -3,7 +3,7 @@
 
   <BaseSettingCard
     :title="$t('settings.disk.title', 1)"
-    :description="$t('settings.disk.description')"
+    :description="$t('settings.disk.description', { appName })"
   >
     <template #action>
       <BaseButton variant="primary-outline" @click="openCreateDiskModal">
@@ -83,6 +83,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { useDiskStore } from '@/scripts/admin/stores/disk'
 import { useCompanyStore } from '@/scripts/admin/stores/company'
 import { useDialogStore } from '@/scripts/stores/dialog'
@@ -237,7 +238,7 @@ function removeDisk(id) {
   dialogStore
     .openDialog({
       title: t('general.are_you_sure'),
-      message: t('settings.disk.confirm_delete'),
+      message: t('settings.disk.confirm_delete', { appName }),
       yesLabel: t('general.ok'),
       noLabel: t('general.cancel'),
       variant: 'danger',

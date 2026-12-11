@@ -739,7 +739,7 @@
     "no_reviews_found": "Za ta modul še ni pregledov!",
     "module_not_purchased": "Modul ni bil kupljen",
     "module_not_found": "Modul ni najden",
-    "version_not_supported": "Ta različica modula ne podpira trenutne različice programa InvoiceShelf",
+    "version_not_supported": "Ta različica modula ne podpira trenutne različice programa {appName}",
     "last_updated": "Zadnjič posodobljeno na",
     "connect_installation": "Povežite namestitev",
     "api_token_description": "Prijavite se v {url} in povežite to namestitev z vnosom žetona API. Po vzpostavitvi povezave se bodo tukaj prikazali vaši kupljeni moduli.",
@@ -931,7 +931,7 @@
       "tax_id": "Davčna identifikacijska številka",
       "vat_id": "Identifikacijska številka za DDV",
       "company_logo": "Logotip podjetja",
-      "section_description": "Informacije o vašem podjetju, ki bodo prikazane na računih, predračunih in drugih dokumentih, ustvarjenih s programom InvoiceShelf.",
+      "section_description": "Informacije o vašem podjetju, ki bodo prikazane na računih, predračunih in drugih dokumentih, ustvarjenih s programom {appName}.",
       "phone": "Telefon",
       "country": "Država",
       "state": "Država",
@@ -1146,9 +1146,9 @@
       "email": "Pošiljanje obvestil na",
       "description": "Katera e-poštna obvestila želite prejemati, ko se kaj spremeni?",
       "invoice_viewed": "Ogled računa",
-      "invoice_viewed_desc": "Ko si vaša stranka ogleda račun, poslan prek nadzorne plošče invoiceshelf.",
+      "invoice_viewed_desc": "Ko si vaša stranka ogleda račun, poslan prek nadzorne plošče {appName}.",
       "estimate_viewed": "Ocena ogledov",
-      "estimate_viewed_desc": "Ko si stranka ogleda predračun, poslan prek nadzorne plošče invoiceshelf.",
+      "estimate_viewed_desc": "Ko si stranka ogleda predračun, poslan prek nadzorne plošče {appName}.",
       "save": "Shrani",
       "email_save_message": "Uspešno shranjena e-pošta",
       "please_enter_email": "Prosimo, vnesite e-poštni naslov"
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Menjalni tečaj",
       "title": "Odpravljanje težav z menjavo valut",
-      "description": "Vnesite menjalni tečaj vseh spodaj navedenih valut, da bo InvoiceShelf pravilno izračunal zneske v {valuti}.",
+      "description": "Vnesite menjalni tečaj vseh spodaj navedenih valut, da bo {appName} pravilno izračunal zneske v {valuti}.",
       "drivers": "Vozniki",
       "new_driver": "Dodajanje novega ponudnika",
       "edit_driver": "Uredi ponudnika",
@@ -1208,7 +1208,7 @@
       "title": "Vrste davkov",
       "add_tax": "Dodajte davek",
       "edit_tax": "Urejanje davka",
-      "description": "Davke lahko dodajate ali odstranjujete po želji. InvoiceShelf podpira davke na posameznih postavkah in na računu.",
+      "description": "Davke lahko dodajate ali odstranjujete po želji. {appName} podpira davke na posameznih postavkah in na računu.",
       "add_new_tax": "Dodajanje novega davka",
       "tax_settings": "Davčne nastavitve",
       "tax_per_item": "Davek na postavko",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "Posodobitev aplikacije",
-      "description": "Program InvoiceShelf lahko preprosto posodobite tako, da s klikom na spodnji gumb preverite, ali je na voljo nova posodobitev.",
+      "description": "Program {appName} lahko preprosto posodobite tako, da s klikom na spodnji gumb preverite, ali je na voljo nova posodobitev.",
       "check_update": "Preverite posodobitve",
       "insider_consent": "Prijavite se na prejemanje sporočil Insider. Priporočamo samo za testiranje.",
       "avail_update": "Na voljo je nova posodobitev",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "Datotečni disk | Datotečni diski",
-      "description": "Privzeto bo InvoiceShelf za shranjevanje varnostnih kopij, avatarjev in drugih slikovnih datotek uporabljal vaš lokalni disk. Glede na svoje želje lahko konfigurirate več diskovnih gonilnikov, kot so DigitalOcean, S3 in Dropbox.",
+      "description": "Privzeto bo {appName} za shranjevanje varnostnih kopij, avatarjev in drugih slikovnih datotek uporabljal vaš lokalni disk. Glede na svoje želje lahko konfigurirate več diskovnih gonilnikov, kot so DigitalOcean, S3 in Dropbox.",
       "created_at": "ustvarjen v",
       "dropbox": "dropbox",
       "name": "Ime",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " To omogočite, če želite samodejno shraniti kopijo vsakega računa, predračuna in potrdila o plačilu PDF na privzeti disk. Če vklopite to možnost, se bo skrajšal čas nalaganja pri pregledovanju datotek PDF.",
       "select_disk": "Izberite Disk",
       "disk_settings": "Nastavitve diska",
-      "confirm_delete": "Vaše obstoječe datoteke in mape na določenem disku ne bodo prizadete, vendar bo vaša konfiguracija diska izbrisana iz programa InvoiceShelf.",
+      "confirm_delete": "Vaše obstoječe datoteke in mape na določenem disku ne bodo prizadete, vendar bo vaša konfiguracija diska izbrisana iz programa {appName}.",
       "action": "Akcija",
       "edit_file_disk": "Urejanje datoteke Disk",
       "success_create": "Disk je bil uspešno dodan",
@@ -1467,7 +1467,7 @@
     "skip": "Preskoči",
     "install_language": {
       "title": "Izberite svoj jezik",
-      "description": "Izberite jezikovni čarovnik za namestitev programa InvoiceShelf"
+      "description": "Izberite jezikovni čarovnik za namestitev programa {appName}"
     },
     "database": {
       "database": "URL spletnega mesta in zbirka podatkov",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Preverjanje domene",
-      "desc": "InvoiceShelf uporablja preverjanje pristnosti na podlagi seje, ki v varnostne namene zahteva preverjanje domene. Vnesite domeno, v kateri boste dostopali do spletne aplikacije.",
+      "desc": "{appName} uporablja preverjanje pristnosti na podlagi seje, ki v varnostne namene zahteva preverjanje domene. Vnesite domeno, v kateri boste dostopali do spletne aplikacije.",
       "app_domain": "Domena aplikacije",
       "verify_now": "Preverite zdaj",
       "success": "Preverjanje domene uspešno.",
@@ -1527,7 +1527,7 @@
       "system_req": "Sistemske zahteve",
       "php_req_version": "Php (zahtevana različica {version})",
       "check_req": "Preverite zahteve",
-      "system_req_desc": "InvoiceShelf ima nekaj strežniških zahtev. Prepričajte se, da ima vaš strežnik zahtevano različico php in vse spodaj navedene razširitve."
+      "system_req_desc": "{appName} ima nekaj strežniških zahtev. Prepričajte se, da ima vaš strežnik zahtevano različico php in vse spodaj navedene razširitve."
     },
     "errors": {
       "migrate_failed": "Selitev ni uspela",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Neveljavna telefonska številka",
-    "invalid_url": "Nepravilen url naslov (npr.: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Nepravilen url naslov (npr.: invoiceshelf.com)",
+    "invalid_url": "Nepravilen url naslov (npr.: https://example.com)",
+    "invalid_domain_url": "Nepravilen url naslov (npr.: example.com)",
     "required": "Polje je obvezno",
     "email_incorrect": "Nepravilna e-pošta.",
     "email_already_taken": "E-pošta je bila že uporabljena.",

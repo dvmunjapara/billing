@@ -658,6 +658,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { Tab, TabGroup, TabList, TabPanel, TabPanels } from '@headlessui/vue'
 import {
   RadioGroup,
@@ -867,6 +868,7 @@ async function installModule() {
           requestResponse.data.message === 'invoiceshelf_version_is_not_supported'
         ) {
           displayMsg.value = t('modules.version_not_supported', {
+            appName,
             version: requestResponse.data.min_invoiceshelf_version,
           })
         } else {
@@ -916,7 +918,7 @@ function getErrorMessage(message) {
       break
 
     case 'version_not_supported':
-      msg.value = t('modules.version_not_supported')
+      msg.value = t('modules.version_not_supported', { appName })
       break
 
     default:

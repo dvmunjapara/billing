@@ -7,7 +7,7 @@ version=$(head -n 1 /var/www/html/version.md)
 
 echo "
 -------------------------------------
-InvoiceShelf Version:  $version
+Application version:  $version
 -------------------------------------"
 
 cd /var/www/html
@@ -85,7 +85,7 @@ SHIPPED_APP_KEY='base64:kgk/4DW1vEVy7aEvet5FPp5un6PIGe/so8H0mvoUtW0='
 APP_KEY_FILE=/var/www/html/storage/app/.app_key
 
 if [ "$APP_KEY" = "$SHIPPED_APP_KEY" ]; then
-    echo "!!!! APP_KEY in this container's environment is the key InvoiceShelf"
+    echo "!!!! APP_KEY in this container's environment is the key the app"
     echo "!!!! used to ship in .env.example, and that key is public. Remove APP_KEY"
     echo "!!!! from the environment (a key is then generated and kept in storage),"
     echo "!!!! or set one of your own, which you can make with:"

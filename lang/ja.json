@@ -739,7 +739,7 @@
     "no_reviews_found": "このモジュールのレビューはまだありません！",
     "module_not_purchased": "モジュールを購入していません",
     "module_not_found": "モジュールが見つかりません",
-    "version_not_supported": "This module version doesn't support the current version of InvoiceShelf",
+    "version_not_supported": "This module version doesn't support the current version of {appName}",
     "last_updated": "最終更新日",
     "connect_installation": "インストールに接続する",
     "api_token_description": "{url} にログインし、APIトークンを入力してこのインストールに接続します。接続が確立されると、購入したモジュールがここに表示されます。",
@@ -931,7 +931,7 @@
       "tax_id": "インボイス事業者番号",
       "vat_id": "法人番号",
       "company_logo": "企業ロゴ",
-      "section_description": "InvoiceShelfによって作成される請求書、見積書、その他の文書に表示される会社に関する情報。",
+      "section_description": "{appName}によって作成される請求書、見積書、その他の文書に表示される会社に関する情報。",
       "phone": "電話",
       "country": "国",
       "state": "都道府県",
@@ -1146,9 +1146,9 @@
       "email": "通知の送信",
       "description": "何かが変更されたときにどのメール通知を受け取りますか？",
       "invoice_viewed": "請求書を閲覧しました",
-      "invoice_viewed_desc": "顧客が請求書を閲覧したら、invoiceshelfダッシュボードで送信されます。",
+      "invoice_viewed_desc": "顧客が請求書を閲覧したら、{appName}ダッシュボードで送信されます。",
       "estimate_viewed": "見積りを閲覧しました",
-      "estimate_viewed_desc": "顧客が見積書を閲覧すると、invoiceshelfダッシュボードで送信された見積りが表示されます。",
+      "estimate_viewed_desc": "顧客が見積書を閲覧すると、{appName}ダッシュボードで送信された見積りが表示されます。",
       "save": "保存",
       "email_save_message": "メールが正常に保存されました。",
       "please_enter_email": "メールアドレスを入力してください"
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "為替レート",
       "title": "通貨交換の問題を修正",
-      "description": "InvoiceShelfが{currency} 金額を正しく計算できるように、以下に記載されているすべての通貨の為替レートを入力してください。",
+      "description": "{appName}が{currency} 金額を正しく計算できるように、以下に記載されているすべての通貨の為替レートを入力してください。",
       "drivers": "ドライバ",
       "new_driver": "新しいプロバイダを追加",
       "edit_driver": "プロバイダを編集する",
@@ -1208,7 +1208,7 @@
       "title": "税の種類",
       "add_tax": "税を追加",
       "edit_tax": "税の編集",
-      "description": "必要に応じて税金を追加または削除できます。InvoiceShelfは請求書だけでなく個々のアイテムに対する税金もサポートしています。",
+      "description": "必要に応じて税金を追加または削除できます。{appName}は請求書だけでなく個々のアイテムに対する税金もサポートしています。",
       "add_new_tax": "新しい税を追加",
       "tax_settings": "税の設定",
       "tax_per_item": "商品ごとの税",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "アプリの更新",
-      "description": "下のボタンをクリックするとInvoiceShelfを簡単にアップデートできます。",
+      "description": "下のボタンをクリックすると{appName}を簡単にアップデートできます。",
       "check_update": "アップデートを確認する",
       "insider_consent": "Insiderリリースにオプトインします。テストのみに推奨されます。",
       "avail_update": "新しいアップデートが利用可能です",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "ファイルディスク | ファイルディスク",
-      "description": "デフォルトではInvoiceShelfはバックアップ、アバター、その他の画像ファイルの保存にローカル ディスクを使用します。好みに応じて、DigitalOcean、S3、Dropbox などの複数のディスク ドライバーを構成できます。",
+      "description": "デフォルトでは{appName}はバックアップ、アバター、その他の画像ファイルの保存にローカル ディスクを使用します。好みに応じて、DigitalOcean、S3、Dropbox などの複数のディスク ドライバーを構成できます。",
       "created_at": "作成日",
       "dropbox": "dropbox",
       "name": "名前",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " 請求書、見積書、支払い領収書の各PDFのコピーをデフォルトのディスクに自動的に保存する場合は、これを有効にします。このオプションをオンにするとPDFを表示するときの読み込み時間が短縮されます。",
       "select_disk": "ディスクを選択",
       "disk_settings": "ディスクの設定",
-      "confirm_delete": "指定されたディスク内の既存のファイルとフォルダは影響を受けませんが、ディスク構成はInvoiceShelfから削除されます。",
+      "confirm_delete": "指定されたディスク内の既存のファイルとフォルダは影響を受けませんが、ディスク構成は{appName}から削除されます。",
       "action": "アクション",
       "edit_file_disk": "ファイルディスクの編集",
       "success_create": "ディスクの追加に成功しました",
@@ -1467,7 +1467,7 @@
     "skip": "スキップ",
     "install_language": {
       "title": "言語選択",
-      "description": "InvoiceShelfをインストールする言語ウィザードを選択してください"
+      "description": "{appName}をインストールする言語ウィザードを選択してください"
     },
     "database": {
       "database": "サイトURLとデータベース",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "ドメイン検証",
-      "desc": "InvoiceShelfはセキュリティ上の理由からドメイン検証を必要とするセッションベースの認証を使用します。Web アプリケーションにアクセスするドメインを入力してください。",
+      "desc": "{appName}はセキュリティ上の理由からドメイン検証を必要とするセッションベースの認証を使用します。Web アプリケーションにアクセスするドメインを入力してください。",
       "app_domain": "アプリのドメイン",
       "verify_now": "今すぐ確認",
       "success": "ドメインの確認に成功しました。",
@@ -1527,7 +1527,7 @@
       "system_req": "システム要件",
       "php_req_version": "PHP（バージョン{version}が必要）",
       "check_req": "要件を確認する",
-      "system_req_desc": "InvoiceShelfにはいくつかのサーバー要件があります。サーバーに必要なPHPバージョンと以下に記載されているすべての拡張機能がインストールされていることを確認してください。"
+      "system_req_desc": "{appName}にはいくつかのサーバー要件があります。サーバーに必要なPHPバージョンと以下に記載されているすべての拡張機能がインストールされていることを確認してください。"
     },
     "errors": {
       "migrate_failed": "移行に失敗しました",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "無効な電話番号",
-    "invalid_url": "無効なURL（例: http://www.invoiceshelf.com）",
-    "invalid_domain_url": "無効なURL（例: invoiceshelf.com）",
+    "invalid_url": "無効なURL（例: https://example.com）",
+    "invalid_domain_url": "無効なURL（例: example.com）",
     "required": "フィールドは必須です",
     "email_incorrect": "メールが間違っています。",
     "email_already_taken": "このメールはすでに使用されています。",

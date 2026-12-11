@@ -1,7 +1,7 @@
 <template>
   <BaseWizardStep
     :title="$t('wizard.req.system_req')"
-    :description="$t('wizard.req.system_req_desc')"
+    :description="$t('wizard.req.system_req_desc', { appName })"
   >
     <div class="w-full">
       <div class="mb-6">
@@ -71,6 +71,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { ref, computed, onMounted } from 'vue'
 import { useInstallationStore } from '@/scripts/admin/stores/installation.js'
 

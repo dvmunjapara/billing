@@ -739,7 +739,7 @@
     "no_reviews_found": "There are no reviews for this module yet!",
     "module_not_purchased": "Module Not Purchased",
     "module_not_found": "Module Not Found",
-    "version_not_supported": "This module version doesn't support the current version of InvoiceShelf",
+    "version_not_supported": "This module version doesn't support the current version of {appName}",
     "last_updated": "Last Updated On",
     "connect_installation": "Connect your installation",
     "api_token_description": "Login to {url} and connect this installation by entering the API Token. Your purchased modules will show up here after the connection is established.",
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Exchange Rate",
       "title": "Fix Currency Exchange issues",
-      "description": "Please enter exchange rate of all the currencies mentioned below to help InvoiceShelf properly calculate the amounts in {currency}.",
+      "description": "Please enter exchange rate of all the currencies mentioned below to help {appName} properly calculate the amounts in {currency}.",
       "drivers": "Drivers",
       "new_driver": "Add New Provider",
       "edit_driver": "Edit Provider",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "Ažuriraj aplikaciju",
-      "description": "Lako možeš da ažuriraš InvoiceShelf tako što ćeš uraditi proveru novih verzija klikom na polje ispod",
+      "description": "Lako možeš da ažuriraš {appName} tako što ćeš uraditi proveru novih verzija klikom na polje ispod",
       "check_update": "Proveri ažuriranost",
       "insider_consent": "Opt-in for Insider releases. Recommended for testing purposes only.",
       "avail_update": "Dostupna je nova verzija",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "File Disk | File Disks",
-      "description": "Podrazumevano ponašanje je da InvoiceShelf koristi lokalni disk za čuvanje bekapa, avatara i ostalih slika. Možete podesiti više od jednog disk drajvera od provajdera poput DigitalOcean, S3 i Dropbox po vašoj želji.",
+      "description": "Podrazumevano ponašanje je da {appName} koristi lokalni disk za čuvanje bekapa, avatara i ostalih slika. Možete podesiti više od jednog disk drajvera od provajdera poput DigitalOcean, S3 i Dropbox po vašoj želji.",
       "created_at": "datum kreiranja",
       "dropbox": "dropbox",
       "name": "Naziv",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " Uključite ovo ako želite da sačuvate kopiju PDF fajla svake Fakture, Profakture i Uplate na vaš podrazumevani disk automatski. Uključivanjem ove opcije ćete smanjiti vreme učitavanja pri pregledu PDF fajlova.",
       "select_disk": "Izaberi Disk",
       "disk_settings": "Disk Podešavanja",
-      "confirm_delete": "Ovo neće uticati na vaše postojeće fajlove i foldere na navedenom disku, ali će se konfiguracija vašeg diska izbrisati iz InvoiceShelfa.",
+      "confirm_delete": "Ovo neće uticati na vaše postojeće fajlove i foldere na navedenom disku, ali će se konfiguracija vašeg diska izbrisati iz {appName}a.",
       "action": "Akcija",
       "edit_file_disk": "Izmeni File Disk",
       "success_create": "Disk uspešno dodat",
@@ -1467,7 +1467,7 @@
     "skip": "Preskoči",
     "install_language": {
       "title": "Choose your language",
-      "description": "Select language wizard to install InvoiceShelf"
+      "description": "Select language wizard to install {appName}"
     },
     "database": {
       "database": "URL stranice & baze podataka",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Domain Verification",
-      "desc": "InvoiceShelf uses Session based authentication which requires domain verification for security purposes. Please enter the domain on which you will be accessing your web application.",
+      "desc": "{appName} uses Session based authentication which requires domain verification for security purposes. Please enter the domain on which you will be accessing your web application.",
       "app_domain": "App Domain",
       "verify_now": "Verify Now",
       "success": "Domain Verify Successfully.",
@@ -1527,7 +1527,7 @@
       "system_req": "Sistemski zahtevi",
       "php_req_version": "Zahteva se PHP verzija {version} ",
       "check_req": "Proveri zahteve",
-      "system_req_desc": "InvoiceShelf ima nekoliko zahteva za server. Proveri da li tvoj server ima potrebnu verziju PHP-a i sva navedena proširenja navedena u nastavku"
+      "system_req_desc": "{appName} ima nekoliko zahteva za server. Proveri da li tvoj server ima potrebnu verziju PHP-a i sva navedena proširenja navedena u nastavku"
     },
     "errors": {
       "migrate_failed": "Neuspešno migriranje",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Pogrešan Broj Telefona",
-    "invalid_url": "Nevažeći URL (primer: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Pogrešan URL (primer: invoiceshelf.com)",
+    "invalid_url": "Nevažeći URL (primer: https://example.com)",
+    "invalid_domain_url": "Pogrešan URL (primer: example.com)",
     "required": "Obavezno polje",
     "email_incorrect": "Pogrešan E-mail",
     "email_already_taken": "Navedeni E-mail je zauzet",

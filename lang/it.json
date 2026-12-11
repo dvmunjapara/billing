@@ -739,7 +739,7 @@
     "no_reviews_found": "Non ci sono ancora recensioni per questo modulo!",
     "module_not_purchased": "Modulo non acquistato",
     "module_not_found": "Modulo non trovato",
-    "version_not_supported": "La versione minima richiesta per questo modulo non corrisponde. Si prega di aggiornare l'app invoiceshelf alla versione: {version} per procedere.",
+    "version_not_supported": "La versione minima richiesta per questo modulo non corrisponde. Si prega di aggiornare l'app {appName} alla versione: {version} per procedere.",
     "last_updated": "Ultimo aggiornamento il",
     "connect_installation": "Collega la tua installazione",
     "api_token_description": "Accedi a {url} e collega questa installazione inserendo l'API Token. I moduli acquistati verranno visualizzati qui dopo aver stabilito la connessione.",
@@ -931,7 +931,7 @@
       "tax_id": "Numero d'identificazione fiscale",
       "vat_id": "Partita IVA",
       "company_logo": "Logo azienda",
-      "section_description": "Informazioni sulla tua azienda che verranno visualizzate su fatture, preventivi  e altri documenti creati da InvoiceShelf.",
+      "section_description": "Informazioni sulla tua azienda che verranno visualizzate su fatture, preventivi  e altri documenti creati da {appName}.",
       "phone": "Telefono",
       "country": "Paese",
       "state": "Provincia",
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Tasso di cambio",
       "title": "Correggi i problemi di cambio valuta",
-      "description": "Inserisci il tasso di cambio di tutte le valute menzionate di seguito per aiutare il InvoiceShelfe a calcolare correttamente gli importi in {currency}.",
+      "description": "Inserisci il tasso di cambio di tutte le valute menzionate di seguito per aiutare il {appName}e a calcolare correttamente gli importi in {currency}.",
       "drivers": "Driver",
       "new_driver": "Aggiungi Nuovo Fornitore",
       "edit_driver": "Modifica Fornitore",
@@ -1208,7 +1208,7 @@
       "title": "Tipi Di Tasse",
       "add_tax": "Aggiungi Imposta",
       "edit_tax": "Modifica imposta",
-      "description": "Puoi aggiungere o rimuovere le tasse a tuo piacimento. InvoiceShelf supporta le tasse sui singoli articoli e anche sulla fattura.",
+      "description": "Puoi aggiungere o rimuovere le tasse a tuo piacimento. {appName} supporta le tasse sui singoli articoli e anche sulla fattura.",
       "add_new_tax": "Aggiungi nuova imposta",
       "tax_settings": "Impostazioni Imposte",
       "tax_per_item": "Tassa per prodotto/servizio",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "Disco File | Dischi File",
-      "description": "Per impostazione predefinita, InvoiceShelf utilizzerà il disco locale per salvare backup, avatar e altri file immagine. È possibile configurare più di un driver disco, come DigitalOcean, S3 e Dropbox, in base alle proprie preferenze.",
+      "description": "Per impostazione predefinita, {appName} utilizzerà il disco locale per salvare backup, avatar e altri file immagine. È possibile configurare più di un driver disco, come DigitalOcean, S3 e Dropbox, in base alle proprie preferenze.",
       "created_at": "creato il",
       "dropbox": "dropbox",
       "name": "Nome",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " Abilita questa opzione, se vuoi salvare automaticamente una copia di ogni PDF Fattura, Preventivo e Ricevuta di Pagamento sul tuo disco predefinito. Attivare questa opzione diminuirà il tempo di caricamento durante la visualizzazione dei PDF.",
       "select_disk": "Seleziona Disco",
       "disk_settings": "Impostazioni Disco",
-      "confirm_delete": "I file e le cartelle esistenti nel disco specificato non saranno toccati, ma la configurazione del disco sarà eliminata dal InvoiceShelf",
+      "confirm_delete": "I file e le cartelle esistenti nel disco specificato non saranno toccati, ma la configurazione del disco sarà eliminata dal {appName}",
       "action": "Azione",
       "edit_file_disk": "Modifica Disco File",
       "success_create": "Disco aggiunto correttamente",
@@ -1467,7 +1467,7 @@
     "skip": "Salta",
     "install_language": {
       "title": "Scegli la tua lingua",
-      "description": "Seleziona la procedura guidata della lingua per installare InvoiceShelf"
+      "description": "Seleziona la procedura guidata della lingua per installare {appName}"
     },
     "database": {
       "database": "URL del sito & database",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Verifica Dominio",
-      "desc": "InvoiceShelf utilizza l'autenticazione basata su sessione, che richiede la verifica del dominio per scopi di sicurezza. Inserisci il dominio su cui accederai alla tua applicazione web.",
+      "desc": "{appName} utilizza l'autenticazione basata su sessione, che richiede la verifica del dominio per scopi di sicurezza. Inserisci il dominio su cui accederai alla tua applicazione web.",
       "app_domain": "Dominio App",
       "verify_now": "Verifica Ora",
       "success": "Dominio Verificato Con Successo.",
@@ -1527,7 +1527,7 @@
       "system_req": "Requisiti di Sistema",
       "php_req_version": "Php (versione {version} richiesta)",
       "check_req": "Controllo Requisiti",
-      "system_req_desc": "InvoiceShelf ha alcuni requisiti server. Assicurati che il tuo server abbia la versione PHP richiesta e tutte le estensioni menzionate di seguito."
+      "system_req_desc": "{appName} ha alcuni requisiti server. Assicurati che il tuo server abbia la versione PHP richiesta e tutte le estensioni menzionate di seguito."
     },
     "errors": {
       "migrate_failed": "Migrazione Fallita",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Numero di telefono invalido",
-    "invalid_url": "URL non valido (es: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "URL non valido (es: invoiceshelf.com)",
+    "invalid_url": "URL non valido (es: https://example.com)",
+    "invalid_domain_url": "URL non valido (es: example.com)",
     "required": "Campo obbligatorio",
     "email_incorrect": "Email non corretta.",
     "email_already_taken": "Email già in uso.",

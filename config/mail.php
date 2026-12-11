@@ -119,8 +119,8 @@ return [
     */
 
     'from' => [
-        'address' => env('MAIL_FROM_ADDRESS', 'hello@invoiceshelf.com'),
-        'name' => env('MAIL_FROM_NAME', 'InvoiceShelf'),
+        'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
+        'name' => app_brand_name(env('MAIL_FROM_NAME')),
     ],
 
 ];

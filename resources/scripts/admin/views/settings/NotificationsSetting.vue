@@ -48,19 +48,20 @@
       <BaseSwitchSection
         v-model="invoiceViewedField"
         :title="$t('settings.notification.invoice_viewed')"
-        :description="$t('settings.notification.invoice_viewed_desc')"
+        :description="$t('settings.notification.invoice_viewed_desc', { appName })"
       />
 
       <BaseSwitchSection
         v-model="estimateViewedField"
         :title="$t('settings.notification.estimate_viewed')"
-        :description="$t('settings.notification.estimate_viewed_desc')"
+        :description="$t('settings.notification.estimate_viewed_desc', { appName })"
       />
     </ul>
   </BaseSettingCard>
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { ref, onMounted, computed, reactive } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { required, email, helpers } from '@vuelidate/validators'

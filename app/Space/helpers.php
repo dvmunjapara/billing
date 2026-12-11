@@ -36,30 +36,11 @@ function get_app_setting($key)
     return Setting::getSetting($key);
 }
 
-/**
- * Get page title
- *
- * @return string
- */
-function get_page_title($company_id)
+function app_brand_name(?string $name = null): string
 {
-    $defaultPageTitle = 'OrderStory';
-
-    if (! InstallUtils::isDbCreated()) {
-        return $defaultPageTitle;
-    }
-
-    $routeName = Route::currentRouteName();
-
-    if ($routeName === 'customer.dashboard') {
-        $pageTitle = CompanySetting::getSetting('customer_portal_page_title', $company_id);
-
-        return $pageTitle ? $pageTitle : $defaultPageTitle;
-    }
-
-    $pageTitle = Setting::getSetting('admin_page_title');
-
-    return $pageTitle ? $pageTitle : $defaultPageTitle;
+    return filled($name) && strcasecmp(trim($name), 'InvoiceShelf') !== 0
+        ? $name
+        : config('app.name');
 }
 
 /**

@@ -230,7 +230,7 @@ class Company extends Model implements HasMedia
             'carbon_time_format' => 'H:i',
             'moment_time_format' => 'HH:mm',
             'invoice_use_time' => 'NO',
-            'notification_email' => 'noreply@invoiceshelf.com',
+            'notification_email' => $this->owner?->email ?? config('mail.from.address'),
             'notify_invoice_viewed' => 'NO',
             'notify_estimate_viewed' => 'NO',
             'tax_per_item' => 'NO',

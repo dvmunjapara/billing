@@ -1,7 +1,7 @@
 <template>
   <BaseSettingCard
     :title="$t('settings.update_app.title')"
-    :description="$t('settings.update_app.description')"
+    :description="$t('settings.update_app.description', { appName })"
   >
     <div class="pb-8 ml-0">
       <label class="text-sm not-italic font-medium input-label">
@@ -240,6 +240,7 @@ docker compose up --force-recreate --build -d</pre>
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { useNotificationStore } from '@/scripts/stores/notification'
 import http from '@/scripts/http'
 import LoadingIcon from '@/scripts/components/icons/LoadingIcon.vue'

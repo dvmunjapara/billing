@@ -739,7 +739,7 @@
     "no_reviews_found": "There are no reviews for this module yet!",
     "module_not_purchased": "Modul nie je kúpený",
     "module_not_found": "Modul sa nenašiel",
-    "version_not_supported": "This module version doesn't support the current version of InvoiceShelf",
+    "version_not_supported": "This module version doesn't support the current version of {appName}",
     "last_updated": "Naposledy upravené",
     "connect_installation": "Pripojte vašu inštaláciu",
     "api_token_description": "Prihláste se k {url} a pripojte túto inštaláciu zadaním API tokenu. Vaše zakúpené moduly sa zobrazia tu po naviazaní pripojenia.",
@@ -910,7 +910,7 @@
       "from_name": "Meno odosielateľa",
       "from_mail": "E-mail odosielateľa",
       "encryption": "E-mailová Enkrypcia",
-      "mail_config_desc": "Nižšie nájdete konfiguráciu E-mailu použitého k odosielaniu E-mailov z aplikácie InvoiceShelf. Môžete taktiež nastaviť spojenie so službami tretích strán ako napríklad Sendgrid, SES a pod."
+      "mail_config_desc": "Nižšie nájdete konfiguráciu E-mailu použitého k odosielaniu E-mailov z aplikácie {appName}. Môžete taktiež nastaviť spojenie so službami tretích strán ako napríklad Sendgrid, SES a pod."
     },
     "pdf": {
       "title": "Nastavenia PDF",
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Exchange Rate",
       "title": "Fix Currency Exchange issues",
-      "description": "Please enter exchange rate of all the currencies mentioned below to help InvoiceShelf properly calculate the amounts in {currency}.",
+      "description": "Please enter exchange rate of all the currencies mentioned below to help {appName} properly calculate the amounts in {currency}.",
       "drivers": "Drivers",
       "new_driver": "Add New Provider",
       "edit_driver": "Edit Provider",
@@ -1208,7 +1208,7 @@
       "title": "Typ daní",
       "add_tax": "Pridať daň",
       "edit_tax": "Upraviť Daň",
-      "description": "Môžete pridať alebo odobrať dane. InvoiceShelf podporuje dane jednotlivých položiek aj na faktúre.",
+      "description": "Môžete pridať alebo odobrať dane. {appName} podporuje dane jednotlivých položiek aj na faktúre.",
       "add_new_tax": "Pridať Novú Daň",
       "tax_settings": "Nastavenia daní",
       "tax_per_item": "Daň pre každú Položku zvlášť",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "File Disk | File Disks",
-      "description": "V predvolenom nastavení použije InvoiceShelf váš lokálny disk na ukladanie záloh, avatarov a iných obrazových súborov. Môžete nakonfigurovať viac ako jeden disku ako napr. DigitalOcean, S3 a Dropbox podľa vašich preferencií.",
+      "description": "V predvolenom nastavení použije {appName} váš lokálny disk na ukladanie záloh, avatarov a iných obrazových súborov. Môžete nakonfigurovať viac ako jeden disku ako napr. DigitalOcean, S3 a Dropbox podľa vašich preferencií.",
       "created_at": "vytvorené",
       "dropbox": "Dropbox",
       "name": "Názov",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": "Túto možnosť povoľte ak si chcete automaticky uložiť kópiu každého súboru PDF s fakturami, odhadmi a príjmami na predvolený disk. Použitím tejto možnosti skrátite dobu načítania pri prezeraní súborov PDF.",
       "select_disk": "Vybrať Disk",
       "disk_settings": "Nastavenie Disku",
-      "confirm_delete": "Vaše existujúce súbory a priečinky na zadanom disku nebudú ovplyvnené ale konfigurácia vášho disku bude odstránená z InvoiceShelfu",
+      "confirm_delete": "Vaše existujúce súbory a priečinky na zadanom disku nebudú ovplyvnené ale konfigurácia vášho disku bude odstránená z {appName}u",
       "action": "Akcia",
       "edit_file_disk": "Upravit Disk",
       "success_create": "Disk úspešne pridaný",
@@ -1467,7 +1467,7 @@
     "skip": "Vynechať",
     "install_language": {
       "title": "Choose your language",
-      "description": "Select language wizard to install InvoiceShelf"
+      "description": "Select language wizard to install {appName}"
     },
     "database": {
       "database": "URL Adresa Aplikácie a Databáza",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Domain Verification",
-      "desc": "InvoiceShelf uses Session based authentication which requires domain verification for security purposes. Please enter the domain on which you will be accessing your web application.",
+      "desc": "{appName} uses Session based authentication which requires domain verification for security purposes. Please enter the domain on which you will be accessing your web application.",
       "app_domain": "App Domain",
       "verify_now": "Verify Now",
       "success": "Domain Verify Successfully.",
@@ -1527,7 +1527,7 @@
       "system_req": "Systémové požiadavky",
       "php_req_version": "Php (verzia {version} požadovaná)",
       "check_req": "Skontrolujte požiadavky",
-      "system_req_desc": "InvoiceShelf má niekoľko požiadaviek na server. Skontrolujte či má váš server požadovanú verziu php a všetky moduly uvedené nižšie."
+      "system_req_desc": "{appName} má niekoľko požiadaviek na server. Skontrolujte či má váš server požadovanú verziu php a všetky moduly uvedené nižšie."
     },
     "errors": {
       "migrate_failed": "Migráci zlyhala",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Zlé telefónné číslo",
-    "invalid_url": "Nesprávna URL adresa (ex: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Nesprávna URL (ex: invoiceshelf.com)",
+    "invalid_url": "Nesprávna URL adresa (ex: https://example.com)",
+    "invalid_domain_url": "Nesprávna URL (ex: example.com)",
     "required": "Povinné pole",
     "email_incorrect": "Zlý email.",
     "email_already_taken": "Email sa uz používa.",

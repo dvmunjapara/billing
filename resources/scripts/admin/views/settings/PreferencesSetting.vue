@@ -2,7 +2,7 @@
   <form action="" class="relative" @submit.prevent="updatePreferencesData">
     <BaseSettingCard
       :title="$t('settings.menu_title.preferences')"
-      :description="$t('settings.preferences.general_settings')"
+      :description="$t('settings.preferences.general_settings', { appName })"
     >
       <BaseInputGrid class="mt-5">
         <BaseInputGroup
@@ -202,6 +202,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { ref, computed, watch, reactive } from 'vue'
 import { useGlobalStore } from '@/scripts/admin/stores/global'
 import { useCompanyStore } from '@/scripts/admin/stores/company'

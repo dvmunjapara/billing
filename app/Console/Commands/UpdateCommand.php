@@ -27,7 +27,7 @@ class UpdateCommand extends Command
      *
      * @var string
      */
-    protected $description = 'Automatically update your InvoiceShelf Core App';
+    protected $description = 'Automatically update the application';
 
     /**
      * Create a new command instance.

@@ -739,7 +739,7 @@
     "no_reviews_found": "Belum ada ulasan untuk produk ini!",
     "module_not_purchased": "Produk belum dibeli",
     "module_not_found": "Modul Tidak Ditemukan",
-    "version_not_supported": "This module version doesn't support the current version of InvoiceShelf",
+    "version_not_supported": "This module version doesn't support the current version of {appName}",
     "last_updated": "Terakhir diperbarui pada",
     "connect_installation": "Hubungkan instalasimu",
     "api_token_description": "Masuk ke {url} dan hubungkan instalasi ini dengan memasukkan Token API. Modul yang Anda beli akan muncul di sini setelah koneksi dibuat.",
@@ -931,7 +931,7 @@
       "tax_id": "Nomor Identifikasi Pajak",
       "vat_id": "Nomor identifikasi PPN",
       "company_logo": "Logo Perusahaan",
-      "section_description": "Informasi tentang perusahaan Anda yang akan ditampilkan pada faktur, penawaran, dan dokumen lain yang dibuat oleh InvoiceShelf.",
+      "section_description": "Informasi tentang perusahaan Anda yang akan ditampilkan pada faktur, penawaran, dan dokumen lain yang dibuat oleh {appName}.",
       "phone": "Telepon",
       "country": "Negara",
       "state": "Provinsi",
@@ -1146,9 +1146,9 @@
       "email": "Kirim Notifikasi ke",
       "description": "Notifikasi email apa saja yang ingin Anda terima saat ada perubahan?",
       "invoice_viewed": "Faktur dilihat",
-      "invoice_viewed_desc": "Ketika pelanggan Anda membuka faktur yang dikirim lewat dashboard InvoiceShelf.",
+      "invoice_viewed_desc": "Ketika pelanggan Anda membuka faktur yang dikirim lewat dashboard {appName}.",
       "estimate_viewed": "Penawaran dilihat",
-      "estimate_viewed_desc": "Ketika pelanggan Anda membuka estimasi yang dikirim lewat dashboard InvoiceShelf.",
+      "estimate_viewed_desc": "Ketika pelanggan Anda membuka estimasi yang dikirim lewat dashboard {appName}.",
       "save": "Simpan",
       "email_save_message": "Email berhasil disimpan",
       "please_enter_email": "Harap Masukkan Email"
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Exchange Rate",
       "title": "Fix Currency Exchange issues",
-      "description": "Please enter exchange rate of all the currencies mentioned below to help InvoiceShelf properly calculate the amounts in {currency}.",
+      "description": "Please enter exchange rate of all the currencies mentioned below to help {appName} properly calculate the amounts in {currency}.",
       "drivers": "Driver",
       "new_driver": "Add New Provider",
       "edit_driver": "Edit Provider",
@@ -1208,7 +1208,7 @@
       "title": "Jenis Pajak",
       "add_tax": "Tambah Pajak",
       "edit_tax": "Ubah Pajak",
-      "description": "Anda dapat menambahkan atau menghapus pajak sesuai kebutuhan Anda. InvoiceShelf mendukung penerapan pajak pada setiap Barang dan juga pada keseluruhan faktur.",
+      "description": "Anda dapat menambahkan atau menghapus pajak sesuai kebutuhan Anda. {appName} mendukung penerapan pajak pada setiap Barang dan juga pada keseluruhan faktur.",
       "add_new_tax": "Tambah Pajak Baru",
       "tax_settings": "Pengaturan Pajak",
       "tax_per_item": "Pajak Per-Barang",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "Perbarui Aplikasi",
-      "description": "You can easily update InvoiceShelf by checking for a new update by clicking the button below",
+      "description": "You can easily update {appName} by checking for a new update by clicking the button below",
       "check_update": "Check for updates",
       "insider_consent": "Opt-in for Insider releases. Recommended for testing purposes only.",
       "avail_update": "New Update available",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "File Disk | File Disks",
-      "description": "By default, InvoiceShelf will use your local disk for saving backups, avatar and other image files. You can configure more than one disk drivers like DigitalOcean, S3 and Dropbox according to your preference.",
+      "description": "By default, {appName} will use your local disk for saving backups, avatar and other image files. You can configure more than one disk drivers like DigitalOcean, S3 and Dropbox according to your preference.",
       "created_at": "created at",
       "dropbox": "dropbox",
       "name": "Nama",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": " Enable this, if you wish to save a copy of each Invoice, Estimate & Payment Receipt PDF on your default disk automatically. Turning this option will decrease the load-time when viewing the PDFs.",
       "select_disk": "Select Disk",
       "disk_settings": "Disk Settings",
-      "confirm_delete": "Your existing files & folders in the specified disk will not be affected but your disk configuration will be deleted from InvoiceShelf",
+      "confirm_delete": "Your existing files & folders in the specified disk will not be affected but your disk configuration will be deleted from {appName}",
       "action": "Aksi",
       "edit_file_disk": "Edit File Disk",
       "success_create": "Disk added successfully",
@@ -1467,7 +1467,7 @@
     "skip": "Lewati",
     "install_language": {
       "title": "Pilih bahasa",
-      "description": "Select language wizard to install InvoiceShelf"
+      "description": "Select language wizard to install {appName}"
     },
     "database": {
       "database": "Alamat Situs Web dan Basisdata",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Verifikasi Domain",
-      "desc": "InvoiceShelf uses Session based authentication which requires domain verification for security purposes. Please enter the domain on which you will be accessing your web application.",
+      "desc": "{appName} uses Session based authentication which requires domain verification for security purposes. Please enter the domain on which you will be accessing your web application.",
       "app_domain": "Domain Aplikasi",
       "verify_now": "Verifikasi Sekarang",
       "success": "Verifikasi Domain berhasil.",
@@ -1527,7 +1527,7 @@
       "system_req": "System Requirements",
       "php_req_version": "Php (diperlukan versi {version})",
       "check_req": "Periksa persyaratan",
-      "system_req_desc": "InvoiceShelf memiliki beberapa persyaratan server. Pastikan serverAnda memiliki versi php yang diperlukan dan semua ekstensi yang disebutkan di bawah ini."
+      "system_req_desc": "{appName} memiliki beberapa persyaratan server. Pastikan serverAnda memiliki versi php yang diperlukan dan semua ekstensi yang disebutkan di bawah ini."
     },
     "errors": {
       "migrate_failed": "Migrasi Gagal",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Invalid Phone Number",
-    "invalid_url": "Alamat web tidak valid (contoh: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Alamat web tidak valid (contoh: invoiceshelf.com)",
+    "invalid_url": "Alamat web tidak valid (contoh: https://example.com)",
+    "invalid_domain_url": "Alamat web tidak valid (contoh: example.com)",
     "required": "Field is required",
     "email_incorrect": "Surel Salah.",
     "email_already_taken": "The email has already been taken.",

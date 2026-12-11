@@ -6,6 +6,7 @@
     <p class="mt-2 text-sm leading-snug text-gray-500" style="max-width: 680px">
       {{
         $t('settings.exchange_rate.description', {
+          appName,
           currency: companyStore.selectedCompanyCurrency.name,
         })
       }}
@@ -69,6 +70,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { useExchangeRateStore } from '@/scripts/admin/stores/exchange-rate'
 import { useCompanyStore } from '@/scripts/admin/stores/company'
 import { useRoute } from 'vue-router'

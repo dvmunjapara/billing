@@ -27,6 +27,19 @@ Route::get('/modules/styles/{style}', StyleController::class);
 
 Route::get('/modules/scripts/{script}', ScriptController::class);
 
+Route::get('/site.webmanifest', function () {
+    return response()->json([
+        'name' => config('app.name'),
+        'short_name' => config('app.name'),
+        'icons' => [
+            ['src' => asset(config('app.brand_logo')), 'sizes' => '512x512', 'type' => 'image/png'],
+        ],
+        'theme_color' => '#121212',
+        'background_color' => '#121212',
+        'display' => 'standalone',
+    ], 200, ['Content-Type' => 'application/manifest+json']);
+})->name('app.manifest');
+
 // Admin Auth
 // ----------------------------------------------
 

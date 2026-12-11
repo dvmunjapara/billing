@@ -739,7 +739,7 @@
     "no_reviews_found": "There are no reviews for this module yet!",
     "module_not_purchased": "Module Not Purchased",
     "module_not_found": "Module Not Found",
-    "version_not_supported": "This module version doesn't support the current version of InvoiceShelf",
+    "version_not_supported": "This module version doesn't support the current version of {appName}",
     "last_updated": "Last Updated On",
     "connect_installation": "Connect your installation",
     "api_token_description": "Login to {url} and connect this installation by entering the API Token. Your purchased modules will show up here after the connection is established.",
@@ -931,7 +931,7 @@
       "tax_id": "Vergi Kimlik Numarası",
       "vat_id": "KDV Kimlik Numarası",
       "company_logo": "Şirket Logosu",
-      "section_description": "InvoiceShelf tarafından oluşturulacak faturaların, proformaların ve diğer evrakların üzerinde görünecek şirket bilgileriniz.",
+      "section_description": "{appName} tarafından oluşturulacak faturaların, proformaların ve diğer evrakların üzerinde görünecek şirket bilgileriniz.",
       "phone": "Telefon",
       "country": "Ülke",
       "state": "Eyalet",
@@ -1146,9 +1146,9 @@
       "email": "Bildirimleri şuna gönder:",
       "description": "Bir değişiklik olduğunda hangi e-posta bildirimlerini almak istersiniz?",
       "invoice_viewed": "Fatura görüntülendi",
-      "invoice_viewed_desc": "Müşteriniz invoiceshelf panosu aracılığıyla gönderilen faturayı görüntülediğinde.",
+      "invoice_viewed_desc": "Müşteriniz {appName} panosu aracılığıyla gönderilen faturayı görüntülediğinde.",
       "estimate_viewed": "Proforma görüntülendi",
-      "estimate_viewed_desc": "Müşteriniz invoiceshelf panosu aracılığıyla gönderilen proformayı görüntülediğinde.",
+      "estimate_viewed_desc": "Müşteriniz {appName} panosu aracılığıyla gönderilen proformayı görüntülediğinde.",
       "save": "Kaydet",
       "email_save_message": "E-posta başarıyla kaydedildi",
       "please_enter_email": "Lütfen E-posta Adresi Girin"
@@ -1175,7 +1175,7 @@
     "exchange_rate": {
       "exchange_rate": "Döviz Kuru",
       "title": "Döviz Kuru Sorunlarını Düzelt",
-      "description": "InvoiceShelf'in {currency} cinsinden tutarları doğru hesaplayabilmesi için aşağıda belirtilen tüm para birimlerinin döviz kurunu girin.",
+      "description": "{appName}'in {currency} cinsinden tutarları doğru hesaplayabilmesi için aşağıda belirtilen tüm para birimlerinin döviz kurunu girin.",
       "drivers": "Sürücüler",
       "new_driver": "Yeni Sağlayıcı Ekle",
       "edit_driver": "Sağlayıcıyı Düzenle",
@@ -1208,7 +1208,7 @@
       "title": "Vergi Türleri",
       "add_tax": "Vergi Ekle",
       "edit_tax": "Vergi Düzenle",
-      "description": "Vergileri istediğiniz gibi ekleyebilir veya kaldırabilirsiniz. InvoiceShelf, Faturanın yanı sıra Bireysel Öğelerdeki Vergileri de destekler.",
+      "description": "Vergileri istediğiniz gibi ekleyebilir veya kaldırabilirsiniz. {appName}, Faturanın yanı sıra Bireysel Öğelerdeki Vergileri de destekler.",
       "add_new_tax": "Yeni Vergi Ekle",
       "tax_settings": "Vergi Ayarları",
       "tax_per_item": "Öğe Başı Vergi",
@@ -1307,7 +1307,7 @@
     },
     "update_app": {
       "title": "Uygulamayı Güncelle",
-      "description": "Aşağıdaki butona tıklayarak yeni bir güncelleme olup olmadığını kontrol ederek InvoiceShelf'ı kolayca güncelleyebilirsiniz",
+      "description": "Aşağıdaki butona tıklayarak yeni bir güncelleme olup olmadığını kontrol ederek {appName}'ı kolayca güncelleyebilirsiniz",
       "check_update": "Güncellemeleri kontrol et",
       "insider_consent": "Opt-in for Insider releases. Recommended for testing purposes only.",
       "avail_update": "Yeni Güncelleştirme Mevcut",
@@ -1355,7 +1355,7 @@
     },
     "disk": {
       "title": "Dosya Diski | Dosya Diskleri",
-      "description": "Varsayılan olarak, InvoiceShelf yedekleri, avatar ve diğer görüntü dosyalarını kaydetmek için yerel diskinizi kullanır. Tercihinize göre DigitalOcean, S3 ve Dropbox gibi birden fazla disk sürücüsünü yapılandırabilirsiniz.",
+      "description": "Varsayılan olarak, {appName} yedekleri, avatar ve diğer görüntü dosyalarını kaydetmek için yerel diskinizi kullanır. Tercihinize göre DigitalOcean, S3 ve Dropbox gibi birden fazla disk sürücüsünü yapılandırabilirsiniz.",
       "created_at": "oluşturulma tarihi",
       "dropbox": "dropbox",
       "name": "Ad",
@@ -1406,7 +1406,7 @@
       "disk_setting_description": "Her Fatura, Teklif & Ödeme Makbuzu PDF'sinin bir kopyasını varsayılan diskinize otomatik olarak kaydetmek istiyorsanız bunu etkinleştirin. Bu seçeneğin aktif edilmesi, PDF'leri görüntülerken yükleme süresini azaltacaktır.",
       "select_disk": "Diski Seçin",
       "disk_settings": "Disk Ayarları",
-      "confirm_delete": "Belirtilen diskteki mevcut dosya ve klasörleriniz etkilenmeyecek ancak disk yapılandırmanız InvoiceShelf'den silinecek",
+      "confirm_delete": "Belirtilen diskteki mevcut dosya ve klasörleriniz etkilenmeyecek ancak disk yapılandırmanız {appName}'den silinecek",
       "action": "Eylem",
       "edit_file_disk": "Dosya Diskini Düzenle",
       "success_create": "Disk başarıyla eklendi",
@@ -1467,7 +1467,7 @@
     "skip": "Atla",
     "install_language": {
       "title": "Choose your language",
-      "description": "Select language wizard to install InvoiceShelf"
+      "description": "Select language wizard to install {appName}"
     },
     "database": {
       "database": "Site URL ve Veritabanı",
@@ -1491,7 +1491,7 @@
     },
     "verify_domain": {
       "title": "Alan Adı Doğrulaması",
-      "desc": "InvoiceShelf, güvenlik amacıyla alan adı doğrulaması gerektiren oturum tabanlı kimlik doğrulama kullanır. Lütfen web uygulamanıza erişeceğiniz alan adını girin.",
+      "desc": "{appName}, güvenlik amacıyla alan adı doğrulaması gerektiren oturum tabanlı kimlik doğrulama kullanır. Lütfen web uygulamanıza erişeceğiniz alan adını girin.",
       "app_domain": "Uygulama Alan Adı",
       "verify_now": "Şimdi Doğrula",
       "success": "Alan Adı Doğrulaması Başarılı.",
@@ -1527,7 +1527,7 @@
       "system_req": "Sistem Gereksinimleri",
       "php_req_version": "Php (gerekli sürüm {version})",
       "check_req": "Gereksinimleri Kontrol Et",
-      "system_req_desc": "InvoiceShelf'in bazı sunucu gereksinimleri vardır. Sunucunuzun gerekli php sürümüne ve aşağıda belirtilen tüm uzantılara sahip olduğundan emin olun."
+      "system_req_desc": "{appName}'in bazı sunucu gereksinimleri vardır. Sunucunuzun gerekli php sürümüne ve aşağıda belirtilen tüm uzantılara sahip olduğundan emin olun."
     },
     "errors": {
       "migrate_failed": "Geçiş Başarısız",
@@ -1543,8 +1543,8 @@
   },
   "validation": {
     "invalid_phone": "Geçersiz Telefon Numarası",
-    "invalid_url": "Geçersiz url (örn: http://www.invoiceshelf.com)",
-    "invalid_domain_url": "Geçersiz url (örn: invoiceshelf.com)",
+    "invalid_url": "Geçersiz url (örn: https://example.com)",
+    "invalid_domain_url": "Geçersiz url (örn: example.com)",
     "required": "Bu alan zorunludur",
     "email_incorrect": "Yanlış E-posta.",
     "email_already_taken": "Bu e-posta zaten alınmış.",

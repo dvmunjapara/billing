@@ -1,13 +1,11 @@
-# InvoiceShelf
+# OrderStory
 
-InvoiceShelf is an open-source web application for creating invoices and estimates,
+OrderStory is an open-source web application for creating invoices and estimates,
 tracking payments, and managing expenses.
 
-## Stable v2 maintenance
+## Upstream
 
-This branch is the stable InvoiceShelf v2 line. It receives security patches only
-through **2027-09-01**; new feature development is focused on the next
-major version.
+OrderStory is based on InvoiceShelf v2. The links below point to the upstream project.
 
 ## Documentation and support
 
@@ -30,4 +28,4 @@ Help translate InvoiceShelf on [Crowdin](https://crowdin.com/project/invoiceshel
 
 ## License
 
-InvoiceShelf is licensed under the [GNU Affero General Public License v3.0](LICENSE).
+OrderStory is licensed under the [GNU Affero General Public License v3.0](LICENSE).

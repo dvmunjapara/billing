@@ -10,7 +10,7 @@ services:
       - /var/lib/mysql84-socket:/run/invoiceshelf-mysql:ro
     env_file: /home/ubuntu/.config/invoiceshelf/app.env
     environment:
-      APP_NAME: InvoiceShelf
+      APP_NAME: OrderStory
       APP_ENV: production
       APP_DEBUG: "false"
       APP_URL: https://billing.divyank.dev

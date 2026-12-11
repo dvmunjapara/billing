@@ -101,7 +101,7 @@ class AppConfigProvider extends ServiceProvider
                     Config::set('mail.from.address', $mailSettings['from_mail']);
                 }
                 if (! empty($mailSettings['from_name'])) {
-                    Config::set('mail.from.name', $mailSettings['from_name']);
+                    Config::set('mail.from.name', app_brand_name($mailSettings['from_name']));
                 }
             }
         } catch (\Exception $e) {

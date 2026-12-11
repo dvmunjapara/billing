@@ -2,7 +2,12 @@
 
 use Illuminate\Support\Facades\Facade;
 
+$app_name = trim((string) env('APP_NAME', ''));
+
 return [
+    'name' => $app_name === '' || strcasecmp($app_name, 'InvoiceShelf') === 0 ? 'OrderStory' : $app_name,
+
+    'brand_logo' => 'favicons/orderstory.png',
 
     /*
     |--------------------------------------------------------------------------

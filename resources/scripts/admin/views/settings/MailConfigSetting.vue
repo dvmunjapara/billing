@@ -3,7 +3,7 @@
 
   <BaseSettingCard
     :title="$t('settings.mail.mail_config')"
-    :description="$t('settings.mail.mail_config_desc')"
+    :description="$t('settings.mail.mail_config_desc', { appName })"
   >
     <div v-if="mailDriverStore && mailDriverStore.mailConfigData" class="mt-14">
       <component
@@ -30,6 +30,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import Smtp from '@/scripts/admin/views/settings/mail-driver/SmtpMailDriver.vue'
 import Mailgun from '@/scripts/admin/views/settings/mail-driver/MailgunMailDriver.vue'
 import Ses from '@/scripts/admin/views/settings/mail-driver/SesMailDriver.vue'

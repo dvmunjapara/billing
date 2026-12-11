@@ -2,7 +2,7 @@
   <form @submit.prevent="updateCompanyData">
     <BaseSettingCard
       :title="$t('settings.company_info.company_info')"
-      :description="$t('settings.company_info.section_description')"
+      :description="$t('settings.company_info.section_description', { appName })"
     >
       <BaseInputGrid class="mt-5">
         <BaseInputGroup :label="$t('settings.company_info.company_logo')">
@@ -134,6 +134,7 @@
 </template>
 
 <script setup>
+import { appName } from '@/scripts/helpers/branding'
 import { reactive, ref, inject, computed } from 'vue'
 import { useGlobalStore } from '@/scripts/admin/stores/global'
 import { useCompanyStore } from '@/scripts/admin/stores/company'

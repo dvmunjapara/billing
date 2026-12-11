@@ -150,7 +150,7 @@ class MailConfigurationController extends Controller
         // Base data that's always available
         $MailData = [
             'mail_driver' => $driver,
-            'from_name' => $mailSettings['from_name'] ?? config('mail.from.name'),
+            'from_name' => app_brand_name($mailSettings['from_name'] ?? config('mail.from.name')),
             'from_mail' => $mailSettings['from_mail'] ?? config('mail.from.address'),
         ];
 

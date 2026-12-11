@@ -3,11 +3,12 @@
 
 <head>
     <meta charset="utf-8">
-    <title>{{ get_page_title(!Request::header('company')) }}</title>
+    <title>{{ app_brand_name(request()->routeIs('customer.dashboard') ? ($customer_page_title ?? null) : ($admin_page_title ?? null)) }}</title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <link rel="apple-touch-icon" href="/favicons/orderstory.png">
-    <link rel="icon" type="image/png" href="/favicons/orderstory.png">
-    <link rel="manifest" href="/favicons/site.webmanifest">
+    <meta name="application-name" content="{{ config('app.name') }}">
+    <link rel="apple-touch-icon" href="{{ asset(config('app.brand_logo')) }}">
+    <link rel="icon" type="image/png" href="{{ asset(config('app.brand_logo')) }}">
+    <link rel="manifest" href="{{ route('app.manifest') }}">
     <meta name="theme-color" content="#121212">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
