@@ -329,6 +329,8 @@
 
     </style>
 
+    @include('app.pdf.invoice.partials.appearance', ['banner' => false])
+
 </head>
 
 <body>
@@ -336,8 +338,8 @@
         <table width="100%">
             <tr>
                 <td class="text-center">
-                    @if ($logo)
-                        <img class="header-logo" style="height:50px" src="{{ \App\Space\ImageUtils::toBase64Src($logo) }}" alt="Company Logo">
+                    @if ($logo && $invoiceAppearance['show_logo'])
+                        <img class="header-logo" style="height:{{ $invoiceAppearance['logo_height'] }}px" src="{{ \App\Space\ImageUtils::toBase64Src($logo) }}" alt="Company Logo">
                     @else
                         @if ($invoice->customer->company)
                             <h2 class="header-logo"> {{ $invoice->customer->company->name }}</h2>
@@ -385,7 +387,7 @@
         </div>
 
         <div class="shipping-address-container shipping-address" @if ($billing_address !== '<br />') style="float:left;" @else style="display:block; float:left: padding-left: 0px;" @endif>
-            @if ($shipping_address)
+            @if ($shipping_address && $invoiceAppearance['show_shipping_address'])
                 <b>@lang('pdf_ship_to')</b> <br>
 
                 {!! $shipping_address !!}
@@ -397,7 +399,7 @@
         </div>
 
         <div class="notes">
-            @if ($notes)
+            @if ($notes && $invoiceAppearance['show_notes'])
                 <div class="notes-label">
                     @lang('pdf_notes')
                 </div>
@@ -405,6 +407,9 @@
                 {!! $notes !!}
             @endif
         </div>
+        @if (filled($invoiceAppearance['footer']))
+            <div class="invoice-footer">{!! nl2br(e($invoiceAppearance['footer'])) !!}</div>
+        @endif
     </div>
 </body>
 

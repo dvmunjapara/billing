@@ -40,7 +40,7 @@ class GotenbergPDFDriver
 {
     public function __construct(private ?ClientInterface $client = null) {}
 
-    public function loadView(string $viewname): GotenbergPDFResponse
+    public function loadView(string $viewname, array $data = []): GotenbergPDFResponse
     {
         $papersize = explode(' ', config('pdf.connections.gotenberg.papersize'));
         if (count($papersize) != 2) {
@@ -60,16 +60,16 @@ class GotenbergPDFDriver
             throw new \RuntimeException('Refusing to render PDF: unsafe Gotenberg host.');
         }
 
-        $request = Gotenberg::chromium($host)
+        $chromium = Gotenberg::chromium($host)
             ->pdf()
             ->margins(0, 0, 0, 0) // Margins can be set using CSS
-            ->paperDimensions($papersize[0], $papersize[1])
-            ->html(
-                Stream::string(
-                    'document.html',
-                    view($viewname)->render(),
-                )
-            );
+            ->paperDimensions($papersize[0], $papersize[1]);
+
+        if (isset($data['invoiceAppearance']['paper_size'])) {
+            $chromium->preferCssPageSize();
+        }
+
+        $request = $chromium->html(Stream::string('document.html', view($viewname, $data)->render()));
         $result = Gotenberg::send($request, $this->client);
 
         return new GotenbergPDFResponse($result);

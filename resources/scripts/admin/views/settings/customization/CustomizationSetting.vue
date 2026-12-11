@@ -11,6 +11,17 @@
 
         <BaseTab
           tab-panel-container="py-4 mt-px"
+          :title="$t('settings.customization.invoice_pdf.title')"
+        >
+          <InvoicePdfCustomizer
+            v-if="companyStore.selectedCompany"
+            :key="companyStore.selectedCompany.id"
+            :company-id="companyStore.selectedCompany.id"
+          />
+        </BaseTab>
+
+        <BaseTab
+          tab-panel-container="py-4 mt-px"
           :title="$t('settings.customization.estimates.title')"
         >
           <EstimatesTab />
@@ -35,8 +46,12 @@
 </template>
 
 <script setup>
+import { useCompanyStore } from '@/scripts/admin/stores/company'
+import InvoicePdfCustomizer from './invoices/InvoicePdfCustomizer.vue'
 import InvoicesTab from '@/scripts/admin/views/settings/customization/invoices/InvoicesTab.vue'
 import EstimatesTab from '@/scripts/admin/views/settings/customization/estimates/EstimatesTab.vue'
 import PaymentsTab from '@/scripts/admin/views/settings/customization/payments/PaymentsTab.vue'
 import ItemsTab from '@/scripts/admin/views/settings/customization/items/ItemsTab.vue'
+
+const companyStore = useCompanyStore()
 </script>

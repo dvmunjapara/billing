@@ -1,6 +1,11 @@
+@php
+    $invoiceAppearance ??= \App\Support\InvoicePdfAppearance::DEFAULTS;
+@endphp
 <table width="100%" class="items-table" cellspacing="0" border="0">
     <tr class="item-table-heading-row">
-        <th width="2%" class="pr-20 text-right item-table-heading">#</th>
+        @if ($invoiceAppearance['show_item_numbers'])
+            <th width="2%" class="pr-20 text-right item-table-heading">#</th>
+        @endif
         <th width="40%" class="pl-0 text-left item-table-heading">@lang('pdf_items_label')</th>
         @foreach($customFields as $field)
             <th class="text-right item-table-heading">{{ $field->label }}</th>
@@ -15,23 +20,19 @@
         @endif
         <th class="text-right item-table-heading">@lang('pdf_amount_label')</th>
     </tr>
-    @php
-        $index = 1
-    @endphp
     @foreach ($invoice->items as $item)
         <tr class="item-row">
-            <td
-                class="pr-20 text-right item-cell"
-                style="vertical-align: top;"
-            >
-                {{$index}}
-            </td>
+            @if ($invoiceAppearance['show_item_numbers'])
+                <td class="pr-20 text-right item-cell" style="vertical-align: top;">{{ $loop->iteration }}</td>
+            @endif
             <td
                 class="pl-0 text-left item-cell"
                 style="vertical-align: top;"
             >
-                <span>{{ $item->name }}</span><br>
-                <span class="item-description">{!! nl2br(htmlspecialchars($item->description)) !!}</span>
+                <span>{{ $item->name }}</span>
+                @if ($invoiceAppearance['show_item_descriptions'] && filled($item->description))
+                    <br><span class="item-description">{!! nl2br(e($item->description)) !!}</span>
+                @endif
             </td>
             @foreach($customFields as $field)
                 <td class="text-right item-cell" style="vertical-align: top;">
@@ -81,9 +82,6 @@
                 {!! format_money_pdf($item->total, $invoice->customer->currency) !!}
             </td>
         </tr>
-        @php
-            $index += 1
-        @endphp
     @endforeach
 </table>
 
@@ -174,7 +172,7 @@
             </td>
             <td
                 class="py-8 border-0 total-border-right item-cell total-table-attribute-value"
-                style="color: #5851D8"
+                style="color: {{ $invoiceAccentInk ?? '#5851D8' }}"
             >
                 {!! format_money_pdf($invoice->total, $invoice->customer->currency)!!}
             </td>
@@ -193,7 +191,7 @@
                 <td class="border-0 total-border-left total-table-attribute-label">
                     @lang('pdf_amount_due')
                 </td>
-                <td class="py-8 border-0 total-border-right item-cell total-table-attribute-value" style="color: #5851D8">
+                <td class="py-8 border-0 total-border-right item-cell total-table-attribute-value" style="color: {{ $invoiceAccentInk ?? '#5851D8' }}">
                     {!! format_money_pdf($invoice->due_amount, $invoice->customer->currency)!!}
                 </td>
             </tr>

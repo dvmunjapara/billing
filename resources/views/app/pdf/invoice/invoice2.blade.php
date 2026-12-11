@@ -379,9 +379,8 @@
 
     </style>
 
-    @if (App::isLocale('th'))
-        @include('app.pdf.locale.th')
-    @endif
+    @include('app.pdf.invoice.partials.appearance', ['banner' => true])
+
 </head>
 
 <body>
@@ -389,8 +388,8 @@
         <table width="100%">
             <tr>
                 <td width="60%" class="header-section-left">
-                    @if ($logo)
-                        <img class="header-logo" style="height:50px" src="{{ \App\Space\ImageUtils::toBase64Src($logo) }}" alt="Company Logo">
+                    @if ($logo && $invoiceAppearance['show_logo'])
+                        <img class="header-logo" style="height:{{ $invoiceAppearance['logo_height'] }}px" src="{{ \App\Space\ImageUtils::toBase64Src($logo) }}" alt="Company Logo">
                     @elseif ($invoice->customer->company)
                         <h1 class="header-logo" style="padding-top: 0px;">
                             {{ $invoice->customer->company->name }}
@@ -415,7 +414,7 @@
                 {!! $company_address !!}
             </div>
 
-            @if ($shipping_address !== '<br />')
+            @if ($invoiceAppearance['show_shipping_address'] && $shipping_address !== '<br />')
                 <div class="shipping-address-container shipping-address">
                     @if ($shipping_address)
                         <b>@lang('pdf_ship_to')</b> <br>
@@ -425,7 +424,7 @@
             @endif
 
 
-            <div class="billing-address-container billing-address" @if ($shipping_address === '<br />') style="float:right; margin-right:30px;" @endif>
+            <div class="billing-address-container billing-address" @if (! $invoiceAppearance['show_shipping_address'] || $shipping_address === '<br />') style="float:right; margin-right:30px;" @endif>
                 @if ($billing_address)
                     <b>@lang('pdf_bill_to')</b> <br>
                     {!! $billing_address !!}
@@ -438,7 +437,7 @@
         @include('app.pdf.invoice.partials.table')
 
         <div class="notes">
-            @if ($notes)
+            @if ($notes && $invoiceAppearance['show_notes'])
                 <div class="notes-label">
                     @lang('pdf_notes')
                 </div>
@@ -446,6 +445,9 @@
                 {!! $notes !!}
             @endif
         </div>
+        @if (filled($invoiceAppearance['footer']))
+            <div class="invoice-footer">{!! nl2br(e($invoiceAppearance['footer'])) !!}</div>
+        @endif
     </div>
 </body>
 

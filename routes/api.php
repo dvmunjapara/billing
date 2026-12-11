@@ -76,6 +76,7 @@ use App\Http\Controllers\V1\Admin\Settings\GetCompanyMailConfigurationController
 use App\Http\Controllers\V1\Admin\Settings\GetCompanySettingsController;
 use App\Http\Controllers\V1\Admin\Settings\GetSettingsController;
 use App\Http\Controllers\V1\Admin\Settings\GetUserSettingsController;
+use App\Http\Controllers\V1\Admin\Settings\InvoicePdfAppearanceController;
 use App\Http\Controllers\V1\Admin\Settings\MailConfigurationController;
 use App\Http\Controllers\V1\Admin\Settings\PDFConfigurationController;
 use App\Http\Controllers\V1\Admin\Settings\TaxTypesController;
@@ -186,6 +187,13 @@ Route::prefix('/v1')->group(function () {
         Route::post('/login', LoginController::class);
 
         Route::post('/finish', FinishController::class);
+    });
+
+    Route::middleware('auth:sanctum')->prefix('/companies/{company}/invoice-pdf')->group(function () {
+        Route::get('/', [InvoicePdfAppearanceController::class, 'show']);
+        Route::put('/', [InvoicePdfAppearanceController::class, 'update']);
+        Route::post('/preview', [InvoicePdfAppearanceController::class, 'preview'])
+            ->middleware('throttle:30,1,invoice-pdf-preview');
     });
 
     Route::middleware(['auth:sanctum', 'company'])->group(function () {

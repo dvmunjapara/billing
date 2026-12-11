@@ -130,3 +130,28 @@ test('the driver renders PDF using the configured paper dimensions', function ()
 
     expect((new GotenbergPDFDriver($client))->loadView('app.pdf.invoice.invoice1')->output())->toBe('%PDF-1.7');
 });
+
+test('the driver lets an invoice paper size override the configured dimensions', function () {
+    config([
+        'pdf.connections.gotenberg.host' => 'http://pdf:3000',
+        'pdf.connections.gotenberg.allowed_private_host' => 'http://pdf:3000',
+        'pdf.connections.gotenberg.papersize' => '200mm 280mm',
+    ]);
+
+    $data = ['invoiceAppearance' => ['paper_size' => 'letter']];
+    $view = Mockery::mock(ViewContract::class);
+    $view->shouldReceive('render')->once()->andReturn('<style>@page { size: letter; }</style>');
+    View::shouldReceive('make')->once()->with('app.pdf.invoice.invoice1', $data, [])->andReturn($view);
+
+    $client = Mockery::mock(ClientInterface::class);
+    $client->shouldReceive('sendRequest')->once()->withArgs(function (RequestInterface $request): bool {
+        $body = (string) $request->getBody();
+
+        expect($body)->toMatch('/name="preferCssPageSize"[^\r\n]*(?:\r\n[^\r\n]+)*\r\n\r\ntrue\r\n/')
+            ->toContain('@page { size: letter; }');
+
+        return true;
+    })->andReturn(new Response(200, ['Content-Type' => 'application/pdf'], '%PDF-1.7'));
+
+    expect((new GotenbergPDFDriver($client))->loadView('app.pdf.invoice.invoice1', $data)->output())->toBe('%PDF-1.7');
+});

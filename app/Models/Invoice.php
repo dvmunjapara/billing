@@ -8,6 +8,7 @@ use App\Mail\SendInvoiceMail;
 use App\Services\SerialNumberFormatter;
 use App\Space\PdfTemplateUtils;
 use App\Support\DocumentTotals;
+use App\Support\InvoicePdfAppearance;
 use App\Support\MoneyConversion;
 use App\Support\PublicToken;
 use App\Support\SafeOrderBy;
@@ -566,7 +567,7 @@ class Invoice extends Model implements HasMedia
         }
     }
 
-    public function getPDFData()
+    public function getPDFData(?array $appearance = null, bool $html_preview = false)
     {
         $taxes = collect();
 
@@ -586,35 +587,45 @@ class Invoice extends Model implements HasMedia
             }
         }
 
-        $invoiceTemplate = self::find($this->id)->template_name;
+        $is_sample = ! $this->exists;
+        $appearance ??= InvoicePdfAppearance::forCompany($this->company_id);
+        $invoiceTemplate = $appearance['layout'] ?? $this->template_name ?? 'invoice1';
 
-        $company = Company::find($this->company_id);
+        $templatePath = 'app.pdf.invoice.'.$invoiceTemplate;
+        if (! $is_sample && $appearance['layout'] === null) {
+            $template = PdfTemplateUtils::findFormattedTemplate('invoice', $invoiceTemplate, '');
+            if ($template === null) {
+                $templatePath = 'app.pdf.invoice.invoice1';
+            } elseif ($template['custom']) {
+                $templatePath = 'pdf_templates::invoice.'.$invoiceTemplate;
+                $appearance = InvoicePdfAppearance::DEFAULTS;
+            }
+        }
+
+        $company = $this->company;
         $locale = CompanySetting::getSetting('language', $company->id);
-        $customFields = CustomField::where('model_type', 'Item')->get();
+        $customFields = $is_sample ? collect() : CustomField::where('company_id', $company->id)->where('model_type', 'Item')->get();
 
         App::setLocale($locale);
 
-        $logo = $company->logo_path;
-
-        view()->share([
+        $data = [
             'invoice' => $this,
             'customFields' => $customFields,
             'company_address' => $this->getCompanyAddress(),
             'shipping_address' => $this->getCustomerShippingAddress(),
             'billing_address' => $this->getCustomerBillingAddress(),
             'notes' => $this->getNotes(),
-            'logo' => $logo ?? null,
+            'logo' => $company->logo_path,
             'taxes' => $taxes,
-        ]);
+            'invoiceAppearance' => $appearance,
+            'invoiceAccentInk' => InvoicePdfAppearance::accentInk($appearance['accent_color']),
+        ];
 
-        $template = PdfTemplateUtils::findFormattedTemplate('invoice', $invoiceTemplate, '');
-        $templatePath = $template['custom'] ? sprintf('pdf_templates::invoice.%s', $invoiceTemplate) : sprintf('app.pdf.invoice.%s', $invoiceTemplate);
-
-        if (request()->has('preview')) {
-            return view($templatePath);
+        if ($html_preview) {
+            return view($templatePath, $data);
         }
 
-        return PDF::loadView($templatePath);
+        return PDF::loadView($templatePath, $data);
     }
 
     public function getEmailAttachmentSetting()
@@ -630,7 +641,7 @@ class Invoice extends Model implements HasMedia
 
     public function getCompanyAddress()
     {
-        if ($this->company && (! $this->company->address()->exists())) {
+        if ($this->company && ! $this->company->address) {
             return false;
         }
 
@@ -641,7 +652,7 @@ class Invoice extends Model implements HasMedia
 
     public function getCustomerShippingAddress()
     {
-        if ($this->customer && (! $this->customer->shippingAddress()->exists())) {
+        if ($this->customer && ! $this->customer->shippingAddress) {
             return false;
         }
 
@@ -654,7 +665,7 @@ class Invoice extends Model implements HasMedia
     {
         $format = CompanySetting::getSetting('invoice_billing_address_format', $this->company_id);
 
-        if (! $this->customer->billingAddress()->exists()) {
+        if (! $this->customer->billingAddress) {
             if (! str_contains((string) $format, '{CUSTOM_CUSTOMER_')) {
                 return false;
             }

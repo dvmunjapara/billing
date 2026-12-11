@@ -20,7 +20,7 @@ class InvoicePdfController extends Controller
         DocumentPdfAccess::authorize($invoice);
 
         if ($request->has('preview')) {
-            return $invoice->getPDFData();
+            return $invoice->getPDFData(html_preview: true);
         }
 
         return $invoice->getGeneratedPDFOrStream('invoice');

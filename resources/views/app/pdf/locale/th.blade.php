@@ -1,34 +1,24 @@
 <style type="text/css">
-    @font-face {
-        font-family: 'THSarabunNew';
-        font-style: normal;
-        font-weight: normal;
-        src: url("{{ resource_path('static/static/fonts/THSarabunNew.ttf') }}") format('truetype');
-    }
+    @foreach ([
+        ['', 'normal', 'normal'],
+        ['-Bold', 'normal', 'bold'],
+        ['-Italic', 'italic', 'normal'],
+        ['-BoldItalic', 'italic', 'bold'],
+    ] as [$suffix, $style, $weight])
+        @php
+            $path = resource_path('static/fonts/THSarabunNew'.$suffix.'.ttf');
+            $source = ($embed_fonts ?? false) ? 'data:font/ttf;base64,'.base64_encode(file_get_contents($path)) : $path;
+        @endphp
 
-    @font-face {
-        font-family: 'THSarabunNew';
-        font-style: normal;
-        font-weight: bold;
-        src: url("{{ resource_path('static/static/fonts/THSarabunNew-Bold.ttf') }}") format('truetype');
-    }
-
-    @font-face {
-        font-family: 'THSarabunNew';
-        font-style: italic;
-        font-weight: normal;
-        src: url("{{ resource_path('static/static/fonts/THSarabunNew-Italic.ttf') }}") format('truetype');
-    }
-
-    @font-face {
-        font-family: 'THSarabunNew';
-        font-style: italic;
-        font-weight: bold;
-        src: url("{{ resource_path('static/static/fonts/THSarabunNew-BoldItalic.ttf') }}") format('truetype');
-    }
+        @font-face {
+            font-family: 'THSarabunNew';
+            font-style: {{ $style }};
+            font-weight: {{ $weight }};
+            src: url("{{ $source }}") format('truetype');
+        }
+    @endforeach
 
     body {
-        font-family: "THSarabunNew", sans-serif !important;
+        font-family: @if ($preferred_font ?? null) "{{ $preferred_font }}", @endif "THSarabunNew", sans-serif !important;
     }
-
 </style>
