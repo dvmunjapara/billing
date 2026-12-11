@@ -6,7 +6,7 @@ import router from '@/scripts/router/index'
 import { defineGlobalComponents } from './global-components'
 import utils from '@/scripts/helpers/utilities.js'
 import _ from 'lodash'
-import { VTooltip } from 'v-tooltip'
+import { vTooltip } from 'floating-vue'
 import { setI18nLanguage } from '@/scripts/helpers/language-loader.js'
 
 const app = createApp(App)
@@ -69,7 +69,7 @@ export default class InvoiceShelf {
     app.use(this.i18n)
     app.use(createPinia())
     app.provide('utils', utils)
-    app.directive('tooltip', VTooltip)
+    app.directive('tooltip', vTooltip)
 
     app.mount('body')
   }

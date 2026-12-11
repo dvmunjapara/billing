@@ -3,7 +3,12 @@
 use App\Http\Requests\PDFConfigurationRequest;
 use App\Services\PDFDrivers\GotenbergPDFDriver;
 use App\Support\GotenbergHostPolicy;
+use GuzzleHttp\Psr7\Response;
+use Illuminate\Contracts\View\View as ViewContract;
 use Illuminate\Support\Facades\Validator;
+use Illuminate\Support\Facades\View;
+use Psr\Http\Client\ClientInterface;
+use Psr\Http\Message\RequestInterface;
 
 /**
  * Build the gotenberg_host rules the way the form request would for a given
@@ -98,4 +103,30 @@ test('the driver still blocks a private host that was not declared', function ()
 
     expect(fn () => (new GotenbergPDFDriver)->loadView('app.pdf.invoice.invoice1'))
         ->toThrow(RuntimeException::class, 'unsafe Gotenberg host');
+});
+
+test('the driver renders PDF using the configured paper dimensions', function () {
+    config([
+        'pdf.connections.gotenberg.host' => 'http://pdf:3000',
+        'pdf.connections.gotenberg.allowed_private_host' => 'http://pdf:3000',
+        'pdf.connections.gotenberg.papersize' => '200mm 280mm',
+    ]);
+
+    $view = Mockery::mock(ViewContract::class);
+    $view->shouldReceive('render')->once()->andReturn('<p>Invoice</p>');
+    View::shouldReceive('make')->once()->with('app.pdf.invoice.invoice1', [], [])->andReturn($view);
+
+    $client = Mockery::mock(ClientInterface::class);
+    $client->shouldReceive('sendRequest')->once()->withArgs(function (RequestInterface $request): bool {
+        $body = (string) $request->getBody();
+
+        expect($request->getUri()->getPath())->toBe('/forms/chromium/convert/html')
+            ->and($body)->toMatch('/name="paperWidth"[^\r\n]*(?:\r\n[^\r\n]+)*\r\n\r\n200mm\r\n/')
+            ->and($body)->toMatch('/name="paperHeight"[^\r\n]*(?:\r\n[^\r\n]+)*\r\n\r\n280mm\r\n/')
+            ->and($body)->toContain('filename="index.html"', '<p>Invoice</p>');
+
+        return true;
+    })->andReturn(new Response(200, ['Content-Type' => 'application/pdf'], '%PDF-1.7'));
+
+    expect((new GotenbergPDFDriver($client))->loadView('app.pdf.invoice.invoice1')->output())->toBe('%PDF-1.7');
 });

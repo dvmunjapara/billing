@@ -4,7 +4,7 @@ FROM --platform=$BUILDPLATFORM node:24 AS static_builder
     # corepack activates the pnpm version pinned in package.json's packageManager field.
     RUN corepack enable && pnpm install --frozen-lockfile && pnpm build
 
-FROM serversideup/php:8.4-fpm-alpine AS base
+FROM serversideup/php:8.5-fpm-alpine AS base
     USER root
     RUN apk add --no-cache bash nano mariadb-client postgresql-client sqlite
     RUN install-php-extensions exif

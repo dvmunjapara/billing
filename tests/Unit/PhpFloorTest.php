@@ -11,5 +11,8 @@ test('the installer asks for at least the PHP the dependencies run on', function
     $id = (int) $match[1];
     $floor = intdiv($id, 10000).'.'.intdiv($id % 10000, 100).'.'.($id % 100);
 
-    expect(version_compare(config('installer.core.minPhpVersion'), $floor, '>='))->toBeTrue();
+    $installer_floor = config('installer.core.minPhpVersion');
+
+    expect(version_compare($installer_floor, $floor, '>='))->toBeTrue()
+        ->and(config('invoiceshelf.min_php_version'))->toBe($installer_floor);
 });

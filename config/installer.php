@@ -13,7 +13,7 @@ return [
     |
     */
     'core' => [
-        'minPhpVersion' => '8.4.1',
+        'minPhpVersion' => '8.5.0',
     ],
     'final' => [
         'key' => true,

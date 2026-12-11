@@ -8,13 +8,13 @@
     "license": "MIT",
     "type": "project",
     "require": {
-        "php": "^8.4",
+        "php": "^8.5",
         "barryvdh/laravel-dompdf": "^v3.0",
         "dragonmantank/cron-expression": "^v3.4",
-        "gotenberg/gotenberg-php": "^2.8",
+        "gotenberg/gotenberg-php": "^3.0",
         "guzzlehttp/guzzle": "^7.9",
         "hashids/hashids": "^5.0",
-        "invoiceshelf/modules": "^1.0.0",
+        "invoiceshelf/modules": "^3.0",
         "laravel/framework": "^13.0",
         "laravel/helpers": "^1.7",
         "laravel/sanctum": "^4.0",
@@ -22,13 +22,13 @@
         "laravel/ui": "^4.6",
         "lavary/laravel-menu": "^1.8",
         "league/flysystem-aws-s3-v3": "^3.29",
-        "predis/predis": "^2.3",
+        "predis/predis": "^3.0",
         "silber/bouncer": "^1.0.4",
         "spatie/flysystem-dropbox": "^3.0",
         "spatie/laravel-backup": "^10.0",
         "spatie/laravel-medialibrary": "^11.11",
-        "symfony/mailer": "^7.3",
-        "symfony/mailgun-mailer": "^7.3"
+        "symfony/mailer": "^8.0",
+        "symfony/mailgun-mailer": "^8.0"
     },
     "require-dev": {
         "barryvdh/laravel-ide-helper": "^3.5",
@@ -38,10 +38,10 @@
         "laravel/sail": "^1.41",
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.6",
-        "pestphp/pest": "^4.0",
-        "pestphp/pest-plugin-faker": "^4.0",
-        "pestphp/pest-plugin-laravel": "^4.0",
-        "phpunit/phpunit": "^12.0",
+        "pestphp/pest": "^5.0",
+        "pestphp/pest-plugin-faker": "^5.0",
+        "pestphp/pest-plugin-laravel": "^5.0",
+        "phpunit/phpunit": "^13.0",
         "spatie/laravel-ignition": "^2.9"
     },
     "autoload": {
@@ -98,7 +98,8 @@
         "sort-packages": true,
         "allow-plugins": {
             "pestphp/pest-plugin": true,
-            "php-http/discovery": true
+            "php-http/discovery": true,
+            "wikimedia/composer-merge-plugin": false
         }
     },
     "minimum-stability": "stable",

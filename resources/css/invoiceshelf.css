@@ -4,7 +4,7 @@
 @import "./components/date-picker.css";
 @import "./components/animation.css";
 @import "./components/pace-loader.css";
-@import "v-tooltip/dist/v-tooltip.css";
+@import "floating-vue/dist/style.css";
 @import "./components/v-tooltips.css";
 
 @plugin "@tailwindcss/forms";

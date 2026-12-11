@@ -7,6 +7,7 @@ use App\Support\GotenbergHostPolicy;
 use Gotenberg\Gotenberg;
 use Gotenberg\Stream;
 use Illuminate\Http\Response;
+use Psr\Http\Client\ClientInterface;
 use Psr\Http\Message\ResponseInterface;
 
 class GotenbergPDFResponse
@@ -37,6 +38,8 @@ class GotenbergPDFResponse
 
 class GotenbergPDFDriver
 {
+    public function __construct(private ?ClientInterface $client = null) {}
+
     public function loadView(string $viewname): GotenbergPDFResponse
     {
         $papersize = explode(' ', config('pdf.connections.gotenberg.papersize'));
@@ -60,14 +63,14 @@ class GotenbergPDFDriver
         $request = Gotenberg::chromium($host)
             ->pdf()
             ->margins(0, 0, 0, 0) // Margins can be set using CSS
-            ->paperSize($papersize[0], $papersize[1])
+            ->paperDimensions($papersize[0], $papersize[1])
             ->html(
                 Stream::string(
                     'document.html',
                     view($viewname)->render(),
                 )
             );
-        $result = Gotenberg::send($request);
+        $result = Gotenberg::send($request, $this->client);
 
         return new GotenbergPDFResponse($result);
     }

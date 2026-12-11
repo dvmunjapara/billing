@@ -6,7 +6,7 @@ run `composer run ai-docs` to (re)create them.
 
 ## Project Overview
 
-InvoiceShelf is an open-source invoicing and expense tracking application built with Laravel 13 (PHP 8.4) and Vue 3. It supports multi-company tenancy, customer portals, recurring invoices, and PDF generation.
+InvoiceShelf is an open-source invoicing and expense tracking application built with Laravel 13 (PHP 8.5) and Vue 3. It supports multi-company tenancy, customer portals, recurring invoices, and PDF generation.
 
 ## Common Commands
 
@@ -115,4 +115,4 @@ Notes on the mechanics:
 
 ## CI Pipeline
 
-GitHub Actions (`check.yaml`): runs Pint style check, then builds frontend and runs Pest tests on PHP 8.4.
+GitHub Actions (`check.yaml`): runs Pint style check, then builds frontend and runs Pest tests on PHP 8.5.
